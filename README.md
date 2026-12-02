@@ -1,4 +1,4 @@
-# Toon Engine v4 (3D), by Karthik
+# Toon Engine v4 (3D), by Nick
 
 A browser-based 3D puppet engine for narrated "What if…" story videos. It uses chibi characters, cel shading, ink outlines and hand-drawn 2D faces. Episodes are JavaScript modules that direct the camera, the acting and the subtitles against word-timed voice audio. The engine renders them frame by frame through headless Chrome and ffmpeg.
 

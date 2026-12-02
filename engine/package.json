@@ -8,7 +8,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "Toon Engine v4 (3D) by Karthik - chibi 3D story-video engine",
+  "description": "Toon Engine v4 (3D) by Nick - chibi 3D story-video engine",
   "dependencies": {
     "puppeteer-core": "^23.6.0",
     "three": "^0.169.0"

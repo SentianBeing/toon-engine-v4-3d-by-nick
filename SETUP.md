@@ -9,8 +9,8 @@
 
 ## 2. Get the code
 ```
-git clone https://github.com/SentianBeing/toon-engine-v4-3d-by-karthik.git
-cd toon-engine-v4-3d-by-karthik/engine
+git clone https://github.com/SentianBeing/toon-engine-v4-3d-by-nick.git
+cd toon-engine-v4-3d-by-nick/engine
 npm install
 pip install -r requirements.txt
 ```
