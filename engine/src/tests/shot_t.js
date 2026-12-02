@@ -1,0 +1,1 @@
+export default async function (studio, a) { for (const [ep, ids] of Object.entries(a.q)) { const E = await import(`../episodes/${ep}.js`); for (const id of ids) { const i = E.SHOT_LIST.findIndex((s) => s.id === id), s = E.SHOT_LIST[i]; console.log('T', ep, id, s.t0.toFixed(2), (s.t1 ?? E.SHOT_LIST[i + 1]?.t0 ?? E.TOTAL).toFixed(2)); } } }

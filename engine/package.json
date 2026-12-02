@@ -1,0 +1,17 @@
+{
+  "name": "toon-engine-v4",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "doctor": "node tools/doctor.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Toon Engine v4 (3D) by Karthik - chibi 3D story-video engine",
+  "dependencies": {
+    "puppeteer-core": "^23.6.0",
+    "three": "^0.169.0"
+  },
+  "private": true
+}

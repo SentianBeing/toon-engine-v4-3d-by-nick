@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toon Engine v4 Character Viewer</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111; overflow: hidden; font-family: system-ui, sans-serif; }
+  #view { position: absolute; inset: 0; }
+  #ui { position: absolute; top: 12px; left: 12px; width: 250px; max-height: calc(100% - 24px); overflow: auto;
+        background: rgba(15,20,35,.86); color: #e8ecf5; border-radius: 10px; padding: 12px; font-size: 13px; }
+  #ui h3 { margin: 10px 0 6px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #9fb0d0; }
+  #ui button { margin: 2px; padding: 5px 8px; border: 0; border-radius: 6px; background: #2a3556; color: #fff; cursor: pointer; font-size: 12px; }
+  #ui button.on { background: #e63b2b; }
+  body.capture #ui { display: none; }
+  /* subtitles + title cards (reference: bold rounded white, thick black outline, lower third) */
+  #sub { position: absolute; left: 0; right: 0; bottom: 13%; text-align: center; pointer-events: none;
+         font-family: 'Nunito', 'Arial Rounded MT Bold', 'Arial Black', sans-serif; font-weight: 900; color: #fff;
+         font-size: calc(100vh * 0.062); line-height: 1.1; letter-spacing: .01em;
+         -webkit-text-stroke: calc(100vh * 0.011) #0b0b12; paint-order: stroke fill;
+         text-shadow: 0 calc(100vh * 0.006) 0 rgba(0,0,0,.55); transform-origin: 50% 70%; }
+  #sub.big { font-size: calc(100vh * 0.2); bottom: 34%; }
+  #sub .hl { color: #ffd23f; }
+  #card { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none;
+          font-family: 'Nunito', 'Arial Black', sans-serif; font-weight: 900; color: #fff; font-size: calc(100vh * 0.11);
+          -webkit-text-stroke: calc(100vh * 0.014) #0b0b12; paint-order: stroke fill; letter-spacing: .04em; opacity: 0; }
+  #labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .tag { position: absolute; transform-origin: 50% 100%; display: flex; flex-direction: column; align-items: center; }
+  .tag .pill { background: #fffdf6; border: calc(100vh * 0.005) solid #0b0b12; border-radius: calc(100vh * 0.03); padding: calc(100vh * 0.008) calc(100vh * 0.02);
+     font-family: 'Nunito', 'Arial Rounded MT Bold', sans-serif; color: #12121a; text-align: center; box-shadow: 0 calc(100vh * 0.006) 0 rgba(0,0,0,.45); white-space: nowrap; }
+  .tag .pill b { display: block; font-weight: 900; font-size: calc(100vh * 0.038); line-height: 1.05; }
+  .tag .pill i { display: block; font-style: normal; font-weight: 800; font-size: calc(100vh * 0.024); color: #4a4f63; }
+  .tag .stem { width: calc(100vh * 0.005); height: calc(100vh * 0.05); background: #0b0b12; }
+  .tag.big .pill b { font-size: calc(100vh * 0.08); }
+  .tag.warn .pill { background: #ffd23f; }
+  .tag.ghost .pill { background: #dff3ff; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&family=Poppins:wght@600;700&family=Fredoka:wght@500;600;700&family=Permanent+Marker&display=block" rel="stylesheet">
+<script type="importmap">
+{ "imports": {
+  "three": "/node_modules/three/build/three.module.js",
+  "three/addons/": "/node_modules/three/examples/jsm/"
+} }
+</script>
+<style>/* 2026-11-29: reference subtitle style for every episode - plain bold white Poppins, soft shadow, no outline */
+#cap{font-family:Poppins,sans-serif !important;font-weight:600 !important;font-size:4.4vh !important;-webkit-text-stroke:0 !important;text-shadow:0 0.25vh 0.9vh rgba(0,0,0,0.8),0 0 0.35vh rgba(0,0,0,0.65) !important;letter-spacing:0 !important;bottom:6.5% !important}</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="labels"></div>
+<div id="sub"></div>
+<div id="card"></div>
+<div id="ui">
+  <b>Toon Engine v4</b>
+  <h3>Character</h3><div id="chars"></div>
+  <h3>Expression</h3><div id="exprs"></div>
+  <h3>Animation</h3><div id="anims"></div>
+  <h3>Pose</h3><div id="poses"></div>
+  <h3>Outfit</h3><div id="outfits"></div>
+  <h3>View</h3><div id="views"></div>
+</div>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>

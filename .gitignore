@@ -1,0 +1,46 @@
+# ---- whitelist: only the engine, the docs and ONE example episode go to git
+/*
+!/.gitignore
+!/README.md
+!/SETUP.md
+!/CLAUDE.md
+!/docs/
+!/engine/
+!/episodes/
+
+# ---- secrets: every person keeps their OWN keys locally (never commit)
+*key*.txt
+*_key*
+.env
+engine/notify_to.txt
+
+# ---- engine: heavy / generated / retired
+engine/node_modules/
+engine/models/kokoro/
+engine/tools/tts_kokoro.py
+engine/assets/sfx/mixkit/*.wav
+engine/assets/sfx/mixkit/*.mp3
+!engine/assets/sfx/mixkit/index.json
+*.decoded.wav
+__pycache__/
+*.pyc
+*.bak
+*.bak_*
+engine/out/
+engine/previews/
+*_frames/
+engine/bully crush.txt
+engine/src/episodes/New script
+engine/index.html.bak_subs
+
+# ---- episodes: only the s91 example (script, plan, voice cache, cast sheets) - renders stay local
+/episodes/*
+!/episodes/Stuck in an Elevator (s91)/
+/episodes/Stuck in an Elevator (s91)/previews/
+/episodes/Stuck in an Elevator (s91)/finals*/
+/episodes/Stuck in an Elevator (s91)/stills/*
+!/episodes/Stuck in an Elevator (s91)/stills/S91_CAST_*.png
+!/episodes/Stuck in an Elevator (s91)/stills/S91_HOOK_stills_v3.png
+episodes/**/audio/mix.wav
+episodes/**/audio/*_stem.wav
+*.mp4

@@ -1,0 +1,1 @@
+export default async function () { const out = []; for (const e of ['p1','p2','p3','p4','p5','p6','p7','p8','p9']) { const E = await import(`../episodes/yandere_${e}.js`); out.push(`${e}=${E.TOTAL.toFixed(3)}`); } console.log('TOTALS ' + out.join(' ')); }

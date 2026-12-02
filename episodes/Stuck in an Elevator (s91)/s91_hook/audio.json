@@ -1,0 +1,93 @@
+{
+ "tail": 1.2,
+ "voiceGain": 0,
+ "musicGain": 0,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/2132.wav",
+   "at": 0.0,
+   "until": 70.86,
+   "gain": -33,
+   "loop": true,
+   "note": "dead elevator: low electrical hum"
+  },
+  {
+   "file": "sfx/el/lock_click.mp3",
+   "at": 0.22,
+   "gain": -16,
+   "note": "emergency lamp clicks on"
+  },
+  {
+   "file": "sfx/custom/rustle.wav",
+   "at": 14.75,
+   "gain": -12,
+   "note": "rustling"
+  },
+  {
+   "file": "sfx/custom/zipper.wav",
+   "at": 16.57,
+   "gain": -11,
+   "note": "a zipper"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 18.59,
+   "gain": -18,
+   "note": "cloth slides off"
+  },
+  {
+   "file": "sfx/custom/cloth_drop.wav",
+   "at": 19.14,
+   "gain": -9,
+   "note": "soft thump on the floor"
+  },
+  {
+   "file": "sfx/el/whoosh_fast.mp3",
+   "at": 30.25,
+   "gain": -20,
+   "note": "hands pulled down"
+  },
+  {
+   "file": "sfx/el/record_scratch.mp3",
+   "at": 40.07,
+   "gain": -19,
+   "note": "she bursts out laughing"
+  },
+  {
+   "file": "sfx/el/cricket_awkward.mp3",
+   "at": 61.459999999999994,
+   "gain": -24,
+   "note": "deadpan beat"
+  },
+  {
+   "file": "sfx/el/tape_rewind.mp3",
+   "at": 70.61,
+   "gain": -12,
+   "note": "tape rewind: let's back up"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/A_2am_tiptoe.wav",
+   "at": 0.4,
+   "until": 32.739999999999995,
+   "gain": -22,
+   "duck": 6,
+   "fadeIn": 0.8,
+   "fadeOut": 0.5,
+   "note": "cheeky-suspicious pizzicato (low)"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/E_tyler.wav",
+   "at": 40.12,
+   "until": 70.66,
+   "gain": -23,
+   "duck": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4,
+   "note": "dry comedy bassoon (low)"
+  }
+ ]
+}

@@ -1,0 +1,1873 @@
+[
+ {
+  "file": "011668c7-77a4-4e47-9a60-bbdbe3118d7c.mp3",
+  "dur": 200.0,
+  "tempo": 117,
+  "loud_db": -17.5,
+  "mood": {
+   "upbeat": 0.716,
+   "party": 0.203,
+   "romantic": 0.029,
+   "calm": 0.018,
+   "comedic": 0.016,
+   "tense": 0.006,
+   "intense": 0.005,
+   "mystery": 0.004,
+   "sad": 0.002,
+   "creepy": 0.0
+  },
+  "top": "upbeat",
+  "sad": 0.002,
+  "best_start": 152.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "upbeat",
+    "p": 0.5
+   },
+   {
+    "t": 38.0,
+    "top": "upbeat",
+    "p": 0.87
+   },
+   {
+    "t": 76.0,
+    "top": "upbeat",
+    "p": 0.88
+   },
+   {
+    "t": 114.0,
+    "top": "upbeat",
+    "p": 0.85
+   },
+   {
+    "t": 152.0,
+    "top": "upbeat",
+    "p": 0.86
+   },
+   {
+    "t": 190.0,
+    "top": "party",
+    "p": 0.38
+   }
+  ]
+ },
+ {
+  "file": "03381c87-92ac-4c05-aaf4-ac65011af2d7.mp3",
+  "dur": 193.9,
+  "tempo": 123,
+  "loud_db": -17.2,
+  "mood": {
+   "intense": 0.219,
+   "party": 0.197,
+   "upbeat": 0.157,
+   "calm": 0.113,
+   "tense": 0.112,
+   "creepy": 0.076,
+   "romantic": 0.045,
+   "sad": 0.044,
+   "mystery": 0.034,
+   "comedic": 0.004
+  },
+  "top": "intense",
+  "sad": 0.044,
+  "best_start": 73.6,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "intense",
+    "p": 0.63
+   },
+   {
+    "t": 36.8,
+    "top": "party",
+    "p": 0.54
+   },
+   {
+    "t": 73.6,
+    "top": "party",
+    "p": 0.45
+   },
+   {
+    "t": 110.4,
+    "top": "intense",
+    "p": 0.35
+   },
+   {
+    "t": 147.2,
+    "top": "intense",
+    "p": 0.27
+   },
+   {
+    "t": 183.9,
+    "top": "calm",
+    "p": 0.36
+   }
+  ]
+ },
+ {
+  "file": "111dcf36-70bd-41a4-b906-3fcd705d9d31.mp3",
+  "dur": 216.0,
+  "tempo": 60,
+  "loud_db": -23.0,
+  "mood": {
+   "comedic": 0.594,
+   "romantic": 0.158,
+   "creepy": 0.116,
+   "upbeat": 0.059,
+   "mystery": 0.051,
+   "calm": 0.009,
+   "tense": 0.006,
+   "party": 0.003,
+   "sad": 0.001,
+   "intense": 0.001
+  },
+  "top": "comedic",
+  "sad": 0.001,
+  "best_start": 123.6,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.72
+   },
+   {
+    "t": 41.2,
+    "top": "comedic",
+    "p": 0.52
+   },
+   {
+    "t": 82.4,
+    "top": "comedic",
+    "p": 0.46
+   },
+   {
+    "t": 123.6,
+    "top": "comedic",
+    "p": 0.5
+   },
+   {
+    "t": 164.8,
+    "top": "comedic",
+    "p": 0.45
+   },
+   {
+    "t": 206.0,
+    "top": "comedic",
+    "p": 0.91
+   }
+  ]
+ },
+ {
+  "file": "19e004e2-c8dd-48e5-9b3c-11a9fb49c0c3.mp3",
+  "dur": 159.7,
+  "tempo": 81,
+  "loud_db": -17.4,
+  "mood": {
+   "comedic": 0.476,
+   "upbeat": 0.259,
+   "romantic": 0.147,
+   "calm": 0.039,
+   "mystery": 0.034,
+   "creepy": 0.022,
+   "party": 0.015,
+   "tense": 0.004,
+   "intense": 0.003,
+   "sad": 0.002
+  },
+  "top": "comedic",
+  "sad": 0.002,
+  "best_start": 119.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.84
+   },
+   {
+    "t": 29.9,
+    "top": "comedic",
+    "p": 0.86
+   },
+   {
+    "t": 59.9,
+    "top": "upbeat",
+    "p": 0.55
+   },
+   {
+    "t": 89.8,
+    "top": "comedic",
+    "p": 0.34
+   },
+   {
+    "t": 119.7,
+    "top": "upbeat",
+    "p": 0.35
+   },
+   {
+    "t": 149.7,
+    "top": "comedic",
+    "p": 0.5
+   }
+  ]
+ },
+ {
+  "file": "1c603a66-35bd-4b05-b0bf-85502faf3c5d.mp3",
+  "dur": 151.0,
+  "tempo": 123,
+  "loud_db": -10.0,
+  "mood": {
+   "upbeat": 0.321,
+   "intense": 0.284,
+   "party": 0.201,
+   "comedic": 0.086,
+   "romantic": 0.04,
+   "tense": 0.039,
+   "calm": 0.018,
+   "mystery": 0.009,
+   "creepy": 0.001,
+   "sad": 0.001
+  },
+  "top": "upbeat",
+  "sad": 0.001,
+  "best_start": 112.8,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "upbeat",
+    "p": 0.68
+   },
+   {
+    "t": 28.2,
+    "top": "upbeat",
+    "p": 0.4
+   },
+   {
+    "t": 56.4,
+    "top": "intense",
+    "p": 0.36
+   },
+   {
+    "t": 84.6,
+    "top": "intense",
+    "p": 0.41
+   },
+   {
+    "t": 112.8,
+    "top": "intense",
+    "p": 0.41
+   },
+   {
+    "t": 141.0,
+    "top": "party",
+    "p": 0.4
+   }
+  ]
+ },
+ {
+  "file": "251d3ce0-344e-4c2d-bdf5-eb00b97bf950.mp3",
+  "dur": 60.0,
+  "tempo": 103,
+  "loud_db": -15.6,
+  "mood": {
+   "tense": 0.731,
+   "creepy": 0.113,
+   "intense": 0.077,
+   "mystery": 0.019,
+   "party": 0.018,
+   "sad": 0.018,
+   "calm": 0.009,
+   "romantic": 0.007,
+   "comedic": 0.004,
+   "upbeat": 0.003
+  },
+  "top": "tense",
+  "sad": 0.018,
+  "best_start": 50.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "tense",
+    "p": 0.66
+   },
+   {
+    "t": 12.5,
+    "top": "tense",
+    "p": 0.8
+   },
+   {
+    "t": 25.0,
+    "top": "tense",
+    "p": 0.78
+   },
+   {
+    "t": 37.5,
+    "top": "tense",
+    "p": 0.67
+   },
+   {
+    "t": 50.0,
+    "top": "tense",
+    "p": 0.74
+   }
+  ]
+ },
+ {
+  "file": "3d2e7e62-6c95-4b2b-8e7a-2656ff20d794.mp3",
+  "dur": 188.6,
+  "tempo": 108,
+  "loud_db": -16.0,
+  "mood": {
+   "upbeat": 0.382,
+   "romantic": 0.254,
+   "comedic": 0.249,
+   "calm": 0.039,
+   "creepy": 0.024,
+   "party": 0.018,
+   "mystery": 0.018,
+   "sad": 0.011,
+   "tense": 0.003,
+   "intense": 0.001
+  },
+  "top": "upbeat",
+  "sad": 0.011,
+  "best_start": 35.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.6
+   },
+   {
+    "t": 35.7,
+    "top": "upbeat",
+    "p": 0.64
+   },
+   {
+    "t": 71.4,
+    "top": "romantic",
+    "p": 0.46
+   },
+   {
+    "t": 107.1,
+    "top": "upbeat",
+    "p": 0.7
+   },
+   {
+    "t": 142.9,
+    "top": "romantic",
+    "p": 0.53
+   },
+   {
+    "t": 178.6,
+    "top": "comedic",
+    "p": 0.86
+   }
+  ]
+ },
+ {
+  "file": "3deeb697-7ddb-41a4-ab75-d1bea93a895e.mp3",
+  "dur": 129.3,
+  "tempo": 172,
+  "loud_db": -21.1,
+  "mood": {
+   "upbeat": 0.577,
+   "comedic": 0.186,
+   "party": 0.114,
+   "calm": 0.046,
+   "romantic": 0.042,
+   "intense": 0.012,
+   "tense": 0.011,
+   "sad": 0.005,
+   "mystery": 0.003,
+   "creepy": 0.003
+  },
+  "top": "upbeat",
+  "sad": 0.005,
+  "best_start": 0.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.43
+   },
+   {
+    "t": 23.9,
+    "top": "upbeat",
+    "p": 0.64
+   },
+   {
+    "t": 47.7,
+    "top": "upbeat",
+    "p": 0.64
+   },
+   {
+    "t": 71.6,
+    "top": "upbeat",
+    "p": 0.69
+   },
+   {
+    "t": 95.4,
+    "top": "upbeat",
+    "p": 0.79
+   },
+   {
+    "t": 119.3,
+    "top": "upbeat",
+    "p": 0.33
+   }
+  ]
+ },
+ {
+  "file": "3e06c852-774b-4d24-bcdc-96560268302a.mp3",
+  "dur": 210.6,
+  "tempo": 123,
+  "loud_db": -18.4,
+  "mood": {
+   "romantic": 0.451,
+   "comedic": 0.118,
+   "calm": 0.114,
+   "sad": 0.096,
+   "upbeat": 0.077,
+   "tense": 0.048,
+   "mystery": 0.044,
+   "intense": 0.041,
+   "party": 0.009,
+   "creepy": 0.001
+  },
+  "top": "romantic",
+  "sad": 0.096,
+  "best_start": 40.1,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.51
+   },
+   {
+    "t": 40.1,
+    "top": "romantic",
+    "p": 0.64
+   },
+   {
+    "t": 80.3,
+    "top": "romantic",
+    "p": 0.59
+   },
+   {
+    "t": 120.4,
+    "top": "romantic",
+    "p": 0.61
+   },
+   {
+    "t": 160.5,
+    "top": "romantic",
+    "p": 0.53
+   },
+   {
+    "t": 200.6,
+    "top": "romantic",
+    "p": 0.3
+   }
+  ]
+ },
+ {
+  "file": "54c9562b-240a-43fb-90d5-b401b7c1544d.mp3",
+  "dur": 66.8,
+  "tempo": 92,
+  "loud_db": -12.6,
+  "mood": {
+   "party": 0.505,
+   "upbeat": 0.354,
+   "intense": 0.047,
+   "tense": 0.038,
+   "romantic": 0.028,
+   "comedic": 0.016,
+   "creepy": 0.005,
+   "calm": 0.004,
+   "mystery": 0.002,
+   "sad": 0.0
+  },
+  "top": "party",
+  "sad": 0.0,
+  "best_start": 45.4,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "party",
+    "p": 0.74
+   },
+   {
+    "t": 11.4,
+    "top": "party",
+    "p": 0.69
+   },
+   {
+    "t": 22.7,
+    "top": "upbeat",
+    "p": 0.49
+   },
+   {
+    "t": 34.1,
+    "top": "upbeat",
+    "p": 0.5
+   },
+   {
+    "t": 45.4,
+    "top": "upbeat",
+    "p": 0.51
+   },
+   {
+    "t": 56.8,
+    "top": "party",
+    "p": 0.69
+   }
+  ]
+ },
+ {
+  "file": "588d581d-3fd5-453d-a0d4-5ce17bfc2a2b.mp3",
+  "dur": 32.7,
+  "tempo": 117,
+  "loud_db": -22.7,
+  "mood": {
+   "comedic": 0.928,
+   "upbeat": 0.054,
+   "party": 0.016,
+   "calm": 0.001,
+   "sad": 0.001,
+   "intense": 0.0,
+   "romantic": 0.0,
+   "tense": 0.0,
+   "mystery": 0.0,
+   "creepy": 0.0
+  },
+  "top": "comedic",
+  "sad": 0.001,
+  "best_start": 22.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.88
+   },
+   {
+    "t": 11.4,
+    "top": "comedic",
+    "p": 0.91
+   },
+   {
+    "t": 22.7,
+    "top": "comedic",
+    "p": 0.99
+   }
+  ]
+ },
+ {
+  "file": "6f65e2ab-d16c-494e-9e56-86939cf09d0d.mp3",
+  "dur": 64.0,
+  "tempo": 123,
+  "loud_db": -16.5,
+  "mood": {
+   "intense": 0.663,
+   "tense": 0.195,
+   "comedic": 0.061,
+   "mystery": 0.022,
+   "calm": 0.017,
+   "party": 0.015,
+   "romantic": 0.011,
+   "upbeat": 0.008,
+   "creepy": 0.006,
+   "sad": 0.004
+  },
+  "top": "intense",
+  "sad": 0.004,
+  "best_start": 43.2,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "intense",
+    "p": 0.64
+   },
+   {
+    "t": 10.8,
+    "top": "intense",
+    "p": 0.43
+   },
+   {
+    "t": 21.6,
+    "top": "intense",
+    "p": 0.74
+   },
+   {
+    "t": 32.4,
+    "top": "intense",
+    "p": 0.81
+   },
+   {
+    "t": 43.2,
+    "top": "intense",
+    "p": 0.71
+   },
+   {
+    "t": 54.0,
+    "top": "intense",
+    "p": 0.65
+   }
+  ]
+ },
+ {
+  "file": "722c9370-4d0c-4ecb-8666-85857cd3270a.mp3",
+  "dur": 35.8,
+  "tempo": 112,
+  "loud_db": -17.0,
+  "mood": {
+   "comedic": 0.92,
+   "upbeat": 0.065,
+   "party": 0.009,
+   "sad": 0.002,
+   "tense": 0.001,
+   "romantic": 0.001,
+   "calm": 0.001,
+   "intense": 0.001,
+   "mystery": 0.001,
+   "creepy": 0.0
+  },
+  "top": "comedic",
+  "sad": 0.002,
+  "best_start": 12.9,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.85
+   },
+   {
+    "t": 12.9,
+    "top": "comedic",
+    "p": 0.91
+   },
+   {
+    "t": 25.8,
+    "top": "comedic",
+    "p": 0.99
+   }
+  ]
+ },
+ {
+  "file": "730e92d5-eac3-47c0-98dd-6f02890db6bf.mp3",
+  "dur": 165.1,
+  "tempo": 112,
+  "loud_db": -12.9,
+  "mood": {
+   "upbeat": 0.494,
+   "party": 0.201,
+   "intense": 0.182,
+   "comedic": 0.062,
+   "tense": 0.029,
+   "romantic": 0.021,
+   "mystery": 0.007,
+   "calm": 0.003,
+   "creepy": 0.001,
+   "sad": 0.0
+  },
+  "top": "upbeat",
+  "sad": 0.0,
+  "best_start": 124.1,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "party",
+    "p": 0.41
+   },
+   {
+    "t": 31.0,
+    "top": "upbeat",
+    "p": 0.75
+   },
+   {
+    "t": 62.0,
+    "top": "upbeat",
+    "p": 0.61
+   },
+   {
+    "t": 93.1,
+    "top": "upbeat",
+    "p": 0.81
+   },
+   {
+    "t": 124.1,
+    "top": "upbeat",
+    "p": 0.41
+   },
+   {
+    "t": 155.1,
+    "top": "intense",
+    "p": 0.44
+   }
+  ]
+ },
+ {
+  "file": "73981092-3149-4442-b17e-500d1785cdc2.mp3",
+  "dur": 392.0,
+  "tempo": 117,
+  "loud_db": -18.0,
+  "mood": {
+   "romantic": 0.261,
+   "calm": 0.257,
+   "intense": 0.172,
+   "tense": 0.113,
+   "mystery": 0.069,
+   "creepy": 0.067,
+   "upbeat": 0.035,
+   "party": 0.013,
+   "sad": 0.009,
+   "comedic": 0.003
+  },
+  "top": "romantic",
+  "sad": 0.009,
+  "best_start": 305.6,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "calm",
+    "p": 0.56
+   },
+   {
+    "t": 76.4,
+    "top": "romantic",
+    "p": 0.36
+   },
+   {
+    "t": 152.8,
+    "top": "intense",
+    "p": 0.66
+   },
+   {
+    "t": 229.2,
+    "top": "romantic",
+    "p": 0.58
+   },
+   {
+    "t": 305.6,
+    "top": "romantic",
+    "p": 0.46
+   },
+   {
+    "t": 382.0,
+    "top": "calm",
+    "p": 0.79
+   }
+  ]
+ },
+ {
+  "file": "74f7c66a-6a4d-4ac1-9e92-ee73ffc7d4f5.mp3",
+  "dur": 193.0,
+  "tempo": 123,
+  "loud_db": -15.0,
+  "mood": {
+   "upbeat": 0.388,
+   "romantic": 0.157,
+   "party": 0.151,
+   "intense": 0.151,
+   "comedic": 0.062,
+   "tense": 0.046,
+   "calm": 0.029,
+   "mystery": 0.013,
+   "sad": 0.002,
+   "creepy": 0.001
+  },
+  "top": "upbeat",
+  "sad": 0.002,
+  "best_start": 73.2,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "party",
+    "p": 0.41
+   },
+   {
+    "t": 36.6,
+    "top": "upbeat",
+    "p": 0.51
+   },
+   {
+    "t": 73.2,
+    "top": "upbeat",
+    "p": 0.39
+   },
+   {
+    "t": 109.8,
+    "top": "upbeat",
+    "p": 0.37
+   },
+   {
+    "t": 146.4,
+    "top": "upbeat",
+    "p": 0.53
+   },
+   {
+    "t": 183.0,
+    "top": "comedic",
+    "p": 0.3
+   }
+  ]
+ },
+ {
+  "file": "76b004c9-1f3f-4e2d-9a19-53e2770e3320.mp3",
+  "dur": 132.4,
+  "tempo": 83,
+  "loud_db": -21.1,
+  "mood": {
+   "upbeat": 0.299,
+   "intense": 0.241,
+   "party": 0.189,
+   "calm": 0.111,
+   "tense": 0.075,
+   "romantic": 0.067,
+   "mystery": 0.011,
+   "comedic": 0.004,
+   "sad": 0.002,
+   "creepy": 0.0
+  },
+  "top": "upbeat",
+  "sad": 0.002,
+  "best_start": 49.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "party",
+    "p": 0.6
+   },
+   {
+    "t": 24.5,
+    "top": "upbeat",
+    "p": 0.47
+   },
+   {
+    "t": 49.0,
+    "top": "upbeat",
+    "p": 0.39
+   },
+   {
+    "t": 73.4,
+    "top": "upbeat",
+    "p": 0.43
+   },
+   {
+    "t": 97.9,
+    "top": "intense",
+    "p": 0.38
+   },
+   {
+    "t": 122.4,
+    "top": "calm",
+    "p": 0.61
+   }
+  ]
+ },
+ {
+  "file": "7df2f123-e36c-4a14-a128-157da549b952.mp3",
+  "dur": 231.0,
+  "tempo": 144,
+  "loud_db": -16.0,
+  "mood": {
+   "upbeat": 0.399,
+   "romantic": 0.166,
+   "calm": 0.158,
+   "comedic": 0.142,
+   "party": 0.049,
+   "intense": 0.027,
+   "tense": 0.025,
+   "mystery": 0.021,
+   "sad": 0.01,
+   "creepy": 0.003
+  },
+  "top": "upbeat",
+  "sad": 0.01,
+  "best_start": 132.6,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.65
+   },
+   {
+    "t": 44.2,
+    "top": "upbeat",
+    "p": 0.59
+   },
+   {
+    "t": 88.4,
+    "top": "upbeat",
+    "p": 0.56
+   },
+   {
+    "t": 132.6,
+    "top": "upbeat",
+    "p": 0.45
+   },
+   {
+    "t": 176.8,
+    "top": "upbeat",
+    "p": 0.59
+   },
+   {
+    "t": 221.0,
+    "top": "calm",
+    "p": 0.78
+   }
+  ]
+ },
+ {
+  "file": "86fb4f19-4569-4354-9611-01fca7d1cf2b.mp3",
+  "dur": 49.0,
+  "tempo": 89,
+  "loud_db": -19.6,
+  "mood": {
+   "upbeat": 0.303,
+   "romantic": 0.301,
+   "calm": 0.222,
+   "comedic": 0.071,
+   "mystery": 0.032,
+   "party": 0.019,
+   "tense": 0.019,
+   "intense": 0.017,
+   "sad": 0.012,
+   "creepy": 0.004
+  },
+  "top": "upbeat",
+  "sad": 0.012,
+  "best_start": 26.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "calm",
+    "p": 0.31
+   },
+   {
+    "t": 13.0,
+    "top": "upbeat",
+    "p": 0.4
+   },
+   {
+    "t": 26.0,
+    "top": "romantic",
+    "p": 0.36
+   },
+   {
+    "t": 39.0,
+    "top": "romantic",
+    "p": 0.32
+   }
+  ]
+ },
+ {
+  "file": "92e803c8-3bd0-4f77-b75a-ed86cf6e1a56.mp3",
+  "dur": 60.0,
+  "tempo": 112,
+  "loud_db": -18.4,
+  "mood": {
+   "tense": 0.568,
+   "intense": 0.386,
+   "creepy": 0.02,
+   "mystery": 0.011,
+   "calm": 0.005,
+   "sad": 0.005,
+   "romantic": 0.003,
+   "party": 0.002,
+   "upbeat": 0.0,
+   "comedic": 0.0
+  },
+  "top": "tense",
+  "sad": 0.005,
+  "best_start": 30.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "intense",
+    "p": 0.54
+   },
+   {
+    "t": 10.0,
+    "top": "tense",
+    "p": 0.57
+   },
+   {
+    "t": 20.0,
+    "top": "intense",
+    "p": 0.51
+   },
+   {
+    "t": 30.0,
+    "top": "tense",
+    "p": 0.6
+   },
+   {
+    "t": 40.0,
+    "top": "tense",
+    "p": 0.65
+   },
+   {
+    "t": 50.0,
+    "top": "tense",
+    "p": 0.7
+   }
+  ]
+ },
+ {
+  "file": "9d609cf4-c2ed-412e-bfa5-836ee94a6d63.mp3",
+  "dur": 209.3,
+  "tempo": 129,
+  "loud_db": -18.9,
+  "mood": {
+   "sad": 0.663,
+   "romantic": 0.125,
+   "upbeat": 0.074,
+   "comedic": 0.056,
+   "calm": 0.025,
+   "party": 0.018,
+   "mystery": 0.018,
+   "intense": 0.011,
+   "tense": 0.009,
+   "creepy": 0.001
+  },
+  "top": "sad",
+  "sad": 0.663,
+  "best_start": 79.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "sad",
+    "p": 0.83
+   },
+   {
+    "t": 39.9,
+    "top": "sad",
+    "p": 0.61
+   },
+   {
+    "t": 79.7,
+    "top": "sad",
+    "p": 0.6
+   },
+   {
+    "t": 119.6,
+    "top": "sad",
+    "p": 0.63
+   },
+   {
+    "t": 159.4,
+    "top": "sad",
+    "p": 0.85
+   },
+   {
+    "t": 199.3,
+    "top": "sad",
+    "p": 0.45
+   }
+  ]
+ },
+ {
+  "file": "a3c3886d-6e88-49b4-bf54-f3a0ed5b1743.mp3",
+  "dur": 61.0,
+  "tempo": 144,
+  "loud_db": -21.1,
+  "mood": {
+   "tense": 0.351,
+   "intense": 0.287,
+   "creepy": 0.142,
+   "calm": 0.118,
+   "sad": 0.038,
+   "mystery": 0.036,
+   "romantic": 0.02,
+   "upbeat": 0.004,
+   "comedic": 0.003,
+   "party": 0.001
+  },
+  "top": "tense",
+  "sad": 0.038,
+  "best_start": 51.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "creepy",
+    "p": 0.52
+   },
+   {
+    "t": 10.2,
+    "top": "tense",
+    "p": 0.4
+   },
+   {
+    "t": 20.4,
+    "top": "tense",
+    "p": 0.44
+   },
+   {
+    "t": 30.6,
+    "top": "tense",
+    "p": 0.41
+   },
+   {
+    "t": 40.8,
+    "top": "intense",
+    "p": 0.54
+   },
+   {
+    "t": 51.0,
+    "top": "intense",
+    "p": 0.54
+   }
+  ]
+ },
+ {
+  "file": "ac915628-fc57-47f8-9ac3-09fb83d5a44b.mp3",
+  "dur": 220.1,
+  "tempo": 92,
+  "loud_db": -11.6,
+  "mood": {
+   "intense": 0.572,
+   "party": 0.184,
+   "upbeat": 0.145,
+   "tense": 0.074,
+   "comedic": 0.017,
+   "romantic": 0.006,
+   "mystery": 0.001,
+   "calm": 0.001,
+   "sad": 0.0,
+   "creepy": 0.0
+  },
+  "top": "intense",
+  "sad": 0.0,
+  "best_start": 168.1,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "intense",
+    "p": 0.35
+   },
+   {
+    "t": 42.0,
+    "top": "intense",
+    "p": 0.74
+   },
+   {
+    "t": 84.0,
+    "top": "intense",
+    "p": 0.41
+   },
+   {
+    "t": 126.1,
+    "top": "intense",
+    "p": 0.6
+   },
+   {
+    "t": 168.1,
+    "top": "intense",
+    "p": 0.71
+   },
+   {
+    "t": 210.1,
+    "top": "intense",
+    "p": 0.62
+   }
+  ]
+ },
+ {
+  "file": "b2b3778c-fcd5-40ac-a678-fed1c495e6be.mp3",
+  "dur": 164.9,
+  "tempo": 185,
+  "loud_db": -14.2,
+  "mood": {
+   "upbeat": 0.478,
+   "comedic": 0.233,
+   "party": 0.137,
+   "romantic": 0.056,
+   "calm": 0.051,
+   "mystery": 0.023,
+   "tense": 0.01,
+   "creepy": 0.006,
+   "intense": 0.006,
+   "sad": 0.002
+  },
+  "top": "upbeat",
+  "sad": 0.002,
+  "best_start": 93.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.41
+   },
+   {
+    "t": 31.0,
+    "top": "upbeat",
+    "p": 0.48
+   },
+   {
+    "t": 62.0,
+    "top": "upbeat",
+    "p": 0.66
+   },
+   {
+    "t": 93.0,
+    "top": "upbeat",
+    "p": 0.74
+   },
+   {
+    "t": 123.9,
+    "top": "upbeat",
+    "p": 0.7
+   },
+   {
+    "t": 154.9,
+    "top": "comedic",
+    "p": 0.72
+   }
+  ]
+ },
+ {
+  "file": "b386828e-b628-45f6-b900-6441a49cc977.mp3",
+  "dur": 158.5,
+  "tempo": 161,
+  "loud_db": -20.3,
+  "mood": {
+   "calm": 0.389,
+   "comedic": 0.14,
+   "romantic": 0.133,
+   "sad": 0.129,
+   "upbeat": 0.11,
+   "mystery": 0.033,
+   "tense": 0.03,
+   "creepy": 0.026,
+   "intense": 0.006,
+   "party": 0.004
+  },
+  "top": "calm",
+  "sad": 0.129,
+  "best_start": 29.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "upbeat",
+    "p": 0.31
+   },
+   {
+    "t": 29.7,
+    "top": "calm",
+    "p": 0.4
+   },
+   {
+    "t": 59.4,
+    "top": "calm",
+    "p": 0.41
+   },
+   {
+    "t": 89.1,
+    "top": "calm",
+    "p": 0.47
+   },
+   {
+    "t": 118.8,
+    "top": "calm",
+    "p": 0.46
+   },
+   {
+    "t": 148.5,
+    "top": "comedic",
+    "p": 0.38
+   }
+  ]
+ },
+ {
+  "file": "b69493a8-9352-46ac-b1b4-8d5d4259b528.mp3",
+  "dur": 187.3,
+  "tempo": 152,
+  "loud_db": -23.5,
+  "mood": {
+   "tense": 0.434,
+   "creepy": 0.159,
+   "intense": 0.144,
+   "calm": 0.14,
+   "mystery": 0.035,
+   "party": 0.035,
+   "sad": 0.023,
+   "romantic": 0.022,
+   "upbeat": 0.008,
+   "comedic": 0.001
+  },
+  "top": "tense",
+  "sad": 0.023,
+  "best_start": 70.9,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "tense",
+    "p": 0.39
+   },
+   {
+    "t": 35.5,
+    "top": "tense",
+    "p": 0.41
+   },
+   {
+    "t": 70.9,
+    "top": "tense",
+    "p": 0.29
+   },
+   {
+    "t": 106.4,
+    "top": "tense",
+    "p": 0.47
+   },
+   {
+    "t": 141.9,
+    "top": "tense",
+    "p": 0.43
+   },
+   {
+    "t": 177.3,
+    "top": "tense",
+    "p": 0.63
+   }
+  ]
+ },
+ {
+  "file": "b6fb4ded-4ba8-4dcc-b12a-d7b7a21ca379.mp3",
+  "dur": 55.4,
+  "tempo": 103,
+  "loud_db": -19.9,
+  "mood": {
+   "comedic": 0.409,
+   "upbeat": 0.213,
+   "sad": 0.139,
+   "tense": 0.097,
+   "calm": 0.062,
+   "intense": 0.059,
+   "romantic": 0.016,
+   "mystery": 0.002,
+   "creepy": 0.002,
+   "party": 0.001
+  },
+  "top": "comedic",
+  "sad": 0.139,
+  "best_start": 0.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.65
+   },
+   {
+    "t": 11.3,
+    "top": "upbeat",
+    "p": 0.49
+   },
+   {
+    "t": 22.7,
+    "top": "comedic",
+    "p": 0.28
+   },
+   {
+    "t": 34.0,
+    "top": "sad",
+    "p": 0.35
+   },
+   {
+    "t": 45.4,
+    "top": "comedic",
+    "p": 0.86
+   }
+  ]
+ },
+ {
+  "file": "bedc79c6-421c-4d67-99d9-0ca889c079e1.mp3",
+  "dur": 229.6,
+  "tempo": 112,
+  "loud_db": -11.7,
+  "mood": {
+   "party": 0.434,
+   "tense": 0.185,
+   "calm": 0.129,
+   "intense": 0.127,
+   "sad": 0.05,
+   "upbeat": 0.04,
+   "romantic": 0.023,
+   "mystery": 0.007,
+   "comedic": 0.003,
+   "creepy": 0.003
+  },
+  "top": "party",
+  "sad": 0.05,
+  "best_start": 175.7,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "tense",
+    "p": 0.34
+   },
+   {
+    "t": 43.9,
+    "top": "party",
+    "p": 0.79
+   },
+   {
+    "t": 87.8,
+    "top": "party",
+    "p": 0.51
+   },
+   {
+    "t": 131.8,
+    "top": "party",
+    "p": 0.79
+   },
+   {
+    "t": 175.7,
+    "top": "intense",
+    "p": 0.37
+   },
+   {
+    "t": 219.6,
+    "top": "calm",
+    "p": 0.44
+   }
+  ]
+ },
+ {
+  "file": "d0c5eba8-53af-4637-a9cc-27628b051cc6.mp3",
+  "dur": 32.7,
+  "tempo": 117,
+  "loud_db": -18.3,
+  "mood": {
+   "comedic": 0.825,
+   "upbeat": 0.15,
+   "sad": 0.008,
+   "romantic": 0.007,
+   "party": 0.003,
+   "mystery": 0.003,
+   "calm": 0.003,
+   "tense": 0.001,
+   "creepy": 0.0,
+   "intense": 0.0
+  },
+  "top": "comedic",
+  "sad": 0.008,
+  "best_start": 11.4,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.75
+   },
+   {
+    "t": 11.4,
+    "top": "comedic",
+    "p": 0.75
+   },
+   {
+    "t": 22.7,
+    "top": "comedic",
+    "p": 0.98
+   }
+  ]
+ },
+ {
+  "file": "d1c5afb8-d254-48a0-9845-313f9b262463.mp3",
+  "dur": 216.0,
+  "tempo": 129,
+  "loud_db": -10.7,
+  "mood": {
+   "upbeat": 0.293,
+   "party": 0.289,
+   "romantic": 0.204,
+   "comedic": 0.055,
+   "calm": 0.053,
+   "tense": 0.032,
+   "creepy": 0.028,
+   "intense": 0.026,
+   "mystery": 0.017,
+   "sad": 0.003
+  },
+  "top": "upbeat",
+  "sad": 0.003,
+  "best_start": 164.8,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "calm",
+    "p": 0.27
+   },
+   {
+    "t": 41.2,
+    "top": "upbeat",
+    "p": 0.47
+   },
+   {
+    "t": 82.4,
+    "top": "upbeat",
+    "p": 0.51
+   },
+   {
+    "t": 123.6,
+    "top": "party",
+    "p": 0.35
+   },
+   {
+    "t": 164.8,
+    "top": "upbeat",
+    "p": 0.4
+   },
+   {
+    "t": 206.0,
+    "top": "romantic",
+    "p": 0.51
+   }
+  ]
+ },
+ {
+  "file": "d23a7dba-0ae7-4802-b81b-aa09dc6a4a40.mp3",
+  "dur": 166.0,
+  "tempo": 144,
+  "loud_db": -9.4,
+  "mood": {
+   "upbeat": 0.42,
+   "party": 0.273,
+   "intense": 0.164,
+   "comedic": 0.063,
+   "romantic": 0.037,
+   "tense": 0.03,
+   "mystery": 0.004,
+   "creepy": 0.004,
+   "calm": 0.003,
+   "sad": 0.0
+  },
+  "top": "upbeat",
+  "sad": 0.0,
+  "best_start": 124.8,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "party",
+    "p": 0.43
+   },
+   {
+    "t": 31.2,
+    "top": "upbeat",
+    "p": 0.56
+   },
+   {
+    "t": 62.4,
+    "top": "upbeat",
+    "p": 0.43
+   },
+   {
+    "t": 93.6,
+    "top": "upbeat",
+    "p": 0.54
+   },
+   {
+    "t": 124.8,
+    "top": "upbeat",
+    "p": 0.49
+   },
+   {
+    "t": 156.0,
+    "top": "party",
+    "p": 0.4
+   }
+  ]
+ },
+ {
+  "file": "db45c53d-e8b7-409c-9ff2-b4b49175048d.mp3",
+  "dur": 128.5,
+  "tempo": 144,
+  "loud_db": -21.5,
+  "mood": {
+   "creepy": 0.883,
+   "mystery": 0.049,
+   "romantic": 0.023,
+   "tense": 0.017,
+   "calm": 0.014,
+   "sad": 0.006,
+   "intense": 0.004,
+   "comedic": 0.002,
+   "upbeat": 0.002,
+   "party": 0.0
+  },
+  "top": "creepy",
+  "sad": 0.006,
+  "best_start": 94.8,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "creepy",
+    "p": 0.97
+   },
+   {
+    "t": 23.7,
+    "top": "creepy",
+    "p": 0.95
+   },
+   {
+    "t": 47.4,
+    "top": "creepy",
+    "p": 0.94
+   },
+   {
+    "t": 71.1,
+    "top": "creepy",
+    "p": 0.8
+   },
+   {
+    "t": 94.8,
+    "top": "creepy",
+    "p": 0.68
+   },
+   {
+    "t": 118.5,
+    "top": "creepy",
+    "p": 0.94
+   }
+  ]
+ },
+ {
+  "file": "e33b083d-3b44-4d0a-be29-192e69e4e602.mp3",
+  "dur": 170.7,
+  "tempo": 89,
+  "loud_db": -20.2,
+  "mood": {
+   "romantic": 0.294,
+   "upbeat": 0.232,
+   "sad": 0.186,
+   "calm": 0.158,
+   "mystery": 0.063,
+   "creepy": 0.018,
+   "intense": 0.014,
+   "comedic": 0.013,
+   "party": 0.012,
+   "tense": 0.01
+  },
+  "top": "romantic",
+  "sad": 0.186,
+  "best_start": 128.6,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "sad",
+    "p": 0.94
+   },
+   {
+    "t": 32.1,
+    "top": "romantic",
+    "p": 0.52
+   },
+   {
+    "t": 64.3,
+    "top": "upbeat",
+    "p": 0.56
+   },
+   {
+    "t": 96.4,
+    "top": "upbeat",
+    "p": 0.55
+   },
+   {
+    "t": 128.6,
+    "top": "romantic",
+    "p": 0.53
+   },
+   {
+    "t": 160.7,
+    "top": "calm",
+    "p": 0.47
+   }
+  ]
+ },
+ {
+  "file": "e54690db-c03b-4aeb-a158-a7b192b53e2b.mp3",
+  "dur": 220.3,
+  "tempo": 144,
+  "loud_db": -9.9,
+  "mood": {
+   "party": 0.334,
+   "upbeat": 0.239,
+   "romantic": 0.109,
+   "intense": 0.101,
+   "comedic": 0.092,
+   "tense": 0.042,
+   "calm": 0.03,
+   "sad": 0.022,
+   "creepy": 0.021,
+   "mystery": 0.01
+  },
+  "top": "party",
+  "sad": 0.022,
+  "best_start": 168.2,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "comedic",
+    "p": 0.34
+   },
+   {
+    "t": 42.1,
+    "top": "intense",
+    "p": 0.25
+   },
+   {
+    "t": 84.1,
+    "top": "party",
+    "p": 0.5
+   },
+   {
+    "t": 126.2,
+    "top": "party",
+    "p": 0.41
+   },
+   {
+    "t": 168.2,
+    "top": "upbeat",
+    "p": 0.37
+   },
+   {
+    "t": 210.3,
+    "top": "party",
+    "p": 0.47
+   }
+  ]
+ },
+ {
+  "file": "edd54ef8-12ff-428d-aa76-bb8b5e8e1a94.mp3",
+  "dur": 60.0,
+  "tempo": 152,
+  "loud_db": -17.9,
+  "mood": {
+   "tense": 0.278,
+   "mystery": 0.176,
+   "creepy": 0.165,
+   "calm": 0.142,
+   "romantic": 0.091,
+   "intense": 0.072,
+   "sad": 0.042,
+   "comedic": 0.021,
+   "party": 0.007,
+   "upbeat": 0.006
+  },
+  "top": "tense",
+  "sad": 0.042,
+  "best_start": 10.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "creepy",
+    "p": 0.42
+   },
+   {
+    "t": 10.0,
+    "top": "mystery",
+    "p": 0.23
+   },
+   {
+    "t": 20.0,
+    "top": "tense",
+    "p": 0.53
+   },
+   {
+    "t": 30.0,
+    "top": "tense",
+    "p": 0.5
+   },
+   {
+    "t": 40.0,
+    "top": "tense",
+    "p": 0.28
+   },
+   {
+    "t": 50.0,
+    "top": "mystery",
+    "p": 0.36
+   }
+  ]
+ },
+ {
+  "file": "f37c6e0b-2d5d-40e1-9532-2f6a69da1615.mp3",
+  "dur": 65.0,
+  "tempo": 117,
+  "loud_db": -14.9,
+  "mood": {
+   "intense": 0.383,
+   "tense": 0.277,
+   "party": 0.128,
+   "upbeat": 0.076,
+   "mystery": 0.062,
+   "comedic": 0.029,
+   "romantic": 0.019,
+   "calm": 0.018,
+   "creepy": 0.005,
+   "sad": 0.003
+  },
+  "top": "intense",
+  "sad": 0.003,
+  "best_start": 44.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "intense",
+    "p": 0.43
+   },
+   {
+    "t": 11.0,
+    "top": "intense",
+    "p": 0.44
+   },
+   {
+    "t": 22.0,
+    "top": "intense",
+    "p": 0.53
+   },
+   {
+    "t": 33.0,
+    "top": "intense",
+    "p": 0.39
+   },
+   {
+    "t": 44.0,
+    "top": "intense",
+    "p": 0.42
+   },
+   {
+    "t": 55.0,
+    "top": "mystery",
+    "p": 0.32
+   }
+  ]
+ },
+ {
+  "file": "test_musicbox.mp3",
+  "dur": 10.0,
+  "tempo": 103,
+  "loud_db": -19.2,
+  "mood": {
+   "creepy": 0.909,
+   "mystery": 0.042,
+   "romantic": 0.035,
+   "comedic": 0.007,
+   "calm": 0.005,
+   "sad": 0.002,
+   "upbeat": 0.001,
+   "tense": 0.0,
+   "party": 0.0,
+   "intense": 0.0
+  },
+  "top": "creepy",
+  "sad": 0.002,
+  "best_start": 0.0,
+  "windows": [
+   {
+    "t": 0.0,
+    "top": "creepy",
+    "p": 0.91
+   }
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Explainer 2D</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@900&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script type="module">
+// ?ep=schrodinger&w=1280&h=720  (capture: window.__ex.frame(t) draws a frame)
+import { Stage } from './src/explainer2d/core.js';
+const q = new URLSearchParams(location.search);
+const W = +q.get('w') || 1280, H = +q.get('h') || 720;
+const c = document.getElementById('c'); c.width = W; c.height = H;
+const ep = await import(`./src/explainer2d/episodes/${q.get('ep') || 'schrodinger'}.js`);
+await document.fonts.load("48px 'Archivo Black'"); await document.fonts.load("900 62px Nunito"); await document.fonts.ready;
+const st = new Stage(c);
+window.__ex = { duration: ep.DURATION, frame: (t) => { const ctx = st.begin(); ctx.clearRect(0, 0, 1920, 1080); ep.render(ctx, t); } };
+if (!q.has('capture')) { const t0 = performance.now(); const loop = () => { window.__ex.frame(((performance.now() - t0) / 1000) % ep.DURATION); requestAnimationFrame(loop); }; loop(); }
+window.__ready = true;
+</script></body></html>

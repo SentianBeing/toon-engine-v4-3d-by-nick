@@ -1,0 +1,177 @@
+{
+ "title": "s91 Stuck in an Elevator - HOOK",
+ "voice_id": "rFhx8PVgXxOyaeAGq9fq",
+ "voice_name": "Daniel - Warm, Mid baritone",
+ "voices": {
+  "mc": "rFhx8PVgXxOyaeAGq9fq",
+  "emma": "rFhx8PVgXxOyaeAGq9fq"
+ },
+ "model": "eleven_v4_turbo",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8
+ },
+ "context": true,
+ "lead": 0.6,
+ "tail": 1.2,
+ "lines": [
+  {
+   "id": "H01",
+   "p": 1,
+   "say": "[panicking] \"Emma, stop. Stop stop stop.\"",
+   "gap": 0.25,
+   "voice": "mc"
+  },
+  {
+   "id": "H02",
+   "p": 2,
+   "say": "[hot, exasperated] \"I can't take it anymore. It's coming off.\"",
+   "gap": 0.2,
+   "voice": "emma"
+  },
+  {
+   "id": "H03",
+   "p": 3,
+   "say": "[panicked] \"You can't just—\"",
+   "gap": 0.1,
+   "voice": "mc"
+  },
+  {
+   "id": "H04",
+   "p": 4,
+   "say": "[flat, dead serious] \"Nick. I'd rather take this off than faint.\"",
+   "gap": 0.35,
+   "voice": "emma"
+  },
+  {
+   "id": "H05",
+   "p": 5,
+   "say": "You slam both hands over your eyes.",
+   "gap": 0.5
+  },
+  {
+   "id": "H06",
+   "p": 6,
+   "say": "Rustling.",
+   "gap": 0.7
+  },
+  {
+   "id": "H07",
+   "p": 7,
+   "say": "A zipper.",
+   "gap": 0.8
+  },
+  {
+   "id": "H08",
+   "p": 8,
+   "say": "Something soft hits the floor.",
+   "gap": 0.6
+  },
+  {
+   "id": "H09",
+   "p": 9,
+   "say": "[calm] \"You can look now.\"",
+   "gap": 0.2,
+   "voice": "emma"
+  },
+  {
+   "id": "H10",
+   "p": 10,
+   "say": "[muffled] \"No.\"",
+   "gap": 0.4,
+   "voice": "mc"
+  },
+  {
+   "id": "H11",
+   "p": 11,
+   "say": "[amused] \"Nick. Open your eyes.\"",
+   "gap": 0.2,
+   "voice": "emma"
+  },
+  {
+   "id": "H12",
+   "p": 12,
+   "say": "[muffled, stubborn] \"I'm good. I'll just live like this.\"",
+   "gap": 0.4,
+   "voice": "mc"
+  },
+  {
+   "id": "H13",
+   "p": 13,
+   "say": "She pulls your hands down herself.",
+   "gap": 0.6
+  },
+  {
+   "id": "H14",
+   "p": 14,
+   "say": "Emma is standing there in a plain white tank top. Her hoodie is in a pile on the floor.",
+   "gap": 0.4
+  },
+  {
+   "id": "H15",
+   "p": 15,
+   "say": "She stares at you. Then she starts laughing.",
+   "gap": 0.2
+  },
+  {
+   "id": "H16",
+   "p": 16,
+   "say": "[laughing] \"Wait. What did you think I was taking off? The entire thing?\"",
+   "gap": 0.2,
+   "voice": "emma"
+  },
+  {
+   "id": "H17",
+   "p": 17,
+   "say": "[flustered] \"No! I— I was being respectful!\"",
+   "gap": 0.25,
+   "voice": "mc"
+  },
+  {
+   "id": "H18",
+   "p": 18,
+   "say": "[teasing] \"Bruh. You were shaking.\"",
+   "gap": 0.2,
+   "voice": "emma"
+  },
+  {
+   "id": "H19",
+   "p": 19,
+   "say": "\"It's a hundred degrees in here. Everyone's shaking.\"",
+   "gap": 0.25,
+   "voice": "mc"
+  },
+  {
+   "id": "H20",
+   "p": 20,
+   "say": "[teasing] \"Your ears are red.\"",
+   "gap": 0.25,
+   "voice": "emma"
+  },
+  {
+   "id": "H21",
+   "p": 21,
+   "say": "[deadpan] \"Everything is red, Emma. We're in an oven.\"",
+   "gap": 0.7,
+   "voice": "mc"
+  },
+  {
+   "id": "H22",
+   "p": 22,
+   "say": "It's hour fourteen. You've been stuck in this elevator since 9 PM last night.",
+   "gap": 0.35
+  },
+  {
+   "id": "H23",
+   "p": 23,
+   "say": "With the girl your mom made you tutor.",
+   "gap": 0.6
+  },
+  {
+   "id": "H24",
+   "p": 24,
+   "say": "Let's back up.",
+   "gap": 0.3
+  }
+ ]
+}
