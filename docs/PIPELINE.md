@@ -3,7 +3,7 @@
 | Step | Command | Check before moving on |
 |---|---|---|
 | Setup check | `node tools/doctor.mjs` | Every line OK; `WebGL GPU:` names your graphics card |
-| New episode | `python tools/new_episode.py "<Concept>" <ep> <script.md>` | `script.json`: one paragraph per line, dialogue in "quotes" |
+| New episode | `python tools/new_episode.py "<Concept>" <ep> <script.md> [--section N] [--prefix H]` (`--section` = the Nth `---` part of the script) | `script.json`: one paragraph per line, dialogue in "quotes" |
 | Voice cost | `python tools/tts_elevenlabs.py <ep>` | Credits are enough; only Daniel is used (it warns otherwise) |
 | Voice | `python tools/tts_elevenlabs.py <ep> --go` | Listen to `audio/narration.wav`. Lines are cached per paragraph, so an edit only re-generates the changed paragraphs |
 | Timing module | `python tools/make_timing_js.py <ep> <module>` | Re-run after **every** voice change |

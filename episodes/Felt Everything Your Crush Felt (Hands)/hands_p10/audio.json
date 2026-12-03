@@ -1,0 +1,778 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": -3,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 0,
+   "until": 98.48,
+   "gain": -34,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "1 AM dorm room tone"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 17.97,
+   "until": 21.16,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 31.55,
+   "until": 33.15,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 35.07,
+   "until": 36.99,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 42.31,
+   "until": 44.87,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 49.24,
+   "until": 55.4,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 71.62,
+   "until": 73.02,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 85.78,
+   "until": 87.82,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "bath water"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/A_2am_tiptoe.wav",
+   "at": 0.1,
+   "until": 17.97,
+   "norm": -19,
+   "gain": -12,
+   "duck": 8,
+   "note": "1 AM texts",
+   "fadeIn": 0.2,
+   "fadeOut": 0.1,
+   "mutes": [
+    [
+     13.32,
+     14.5
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 17.97,
+   "until": 24.0,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "lavender oil / AVA / goodnight",
+   "fadeIn": 0.3,
+   "fadeOut": 0.3,
+   "mutes": [
+    [
+     21.2,
+     21.95
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 24.1,
+   "until": 29.5,
+   "norm": -19,
+   "gain": -11,
+   "duck": 8,
+   "note": "he prays",
+   "fadeIn": 0.3,
+   "fadeOut": 0.2
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 31.5,
+   "until": 41.25,
+   "norm": -19,
+   "gain": -9,
+   "duck": 8,
+   "note": "warm water, slowly rising, inch by inch",
+   "fadeIn": 0.6,
+   "fadeOut": 0.2,
+   "trim": [
+    6,
+    30
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/B_heartrace.wav",
+   "at": 41.29,
+   "until": 47.75,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "her heart: racing, pounding",
+   "fadeIn": 0.1,
+   "fadeOut": 0.05
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 49.25,
+   "until": 55.45,
+   "norm": -19,
+   "gain": -11,
+   "duck": 8,
+   "note": "just lying there. thinking.",
+   "fadeIn": 0.4,
+   "fadeOut": 0.2
+  },
+  {
+   "type": "music",
+   "file": "audio/music/V_tease.wav",
+   "at": 55.5,
+   "until": 73.05,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "can u feel that / the dots",
+   "fadeIn": 0.1,
+   "fadeOut": 0.2,
+   "mutes": [
+    [
+     67.7,
+     69.0
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Q_brad.wav",
+   "at": 73.1,
+   "until": 81.65,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "Tyler: is it Brad",
+   "fadeIn": 0.05,
+   "fadeOut": 0.1
+  },
+  {
+   "type": "music",
+   "file": "audio/music/B_heartrace.wav",
+   "at": 81.72,
+   "until": 87.9,
+   "norm": -19,
+   "gain": -11,
+   "duck": 8,
+   "note": "two hearts racing",
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "type": "music",
+   "file": "audio/music/K_wish.wav",
+   "at": 87.9,
+   "until": 98.48,
+   "norm": -19,
+   "gain": -9,
+   "duck": 8,
+   "note": "outro question",
+   "fadeIn": 0.5,
+   "fadeOut": 1.2
+  },
+  {
+   "file": "sfx/phone_buzz.wav",
+   "at": 1.58,
+   "gain": -8,
+   "note": "bzzt"
+  },
+  {
+   "file": "sfx/phone_buzz.wav",
+   "at": 55.96,
+   "gain": -8,
+   "note": "bzzt one last time"
+  },
+  {
+   "file": "synth:pop",
+   "at": 3.71,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 7.53,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 7.93,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 11.72,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 12.12,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 14.5,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 16.6,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 18.02,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 21.21,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 22.26,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 58.41,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 65.6,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 70.87,
+   "gain": -15,
+   "note": "message"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 13.3,
+   "gain": -11,
+   "note": "bath. SNAP"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 13.35,
+   "gain": -12,
+   "note": "!"
+  },
+  {
+   "file": "synth:pop",
+   "at": 15.34,
+   "gain": -12,
+   "note": "nosebleed"
+  },
+  {
+   "file": "sfx/mixkit/1458.wav",
+   "at": 15.4,
+   "gain": -15,
+   "note": "steam"
+  },
+  {
+   "file": "sfx/mixkit/3179.wav",
+   "at": 18.5,
+   "gain": -17,
+   "note": "lavender drop"
+  },
+  {
+   "file": "sfx/mixkit/3179.wav",
+   "at": 19.2,
+   "gain": -17,
+   "note": "lavender drop"
+  },
+  {
+   "file": "sfx/mixkit/3179.wav",
+   "at": 19.9,
+   "gain": -17,
+   "note": "lavender drop"
+  },
+  {
+   "file": "sfx/mixkit/3179.wav",
+   "at": 20.6,
+   "gain": -17,
+   "note": "lavender drop"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 21.15,
+   "gain": -10,
+   "note": "AVA! jolt"
+  },
+  {
+   "file": "sfx/mixkit/2192.wav",
+   "at": 22.8,
+   "gain": -11,
+   "note": "kiss"
+  },
+  {
+   "file": "sfx/mixkit/871.wav",
+   "at": 27.75,
+   "gain": -14,
+   "note": "holy light"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 30.35,
+   "gain": -9,
+   "note": "thump: then you feel it"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 32.3,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 34.0,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 36.2,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 72.0,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 72.6,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 86.4,
+   "gain": -17,
+   "note": "bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 41.29,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 41.79,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 42.29,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 42.79,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 43.29,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 43.79,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 44.16,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 44.53,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 44.9,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 45.27,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 45.64,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 46.01,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 46.38,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 46.75,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 47.12,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 47.49,
+   "gain": -12,
+   "note": "her heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 47.72,
+   "gain": -9,
+   "note": "sits up"
+  },
+  {
+   "file": "sfx/mixkit/2925.wav",
+   "at": 77.75,
+   "gain": -12,
+   "note": "snot bubble pop"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 78.52,
+   "gain": -12,
+   "note": "THERE IS NO BRAD punch"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 79.08,
+   "gain": -12,
+   "note": "THERE IS NO BRAD punch"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 79.64,
+   "gain": -12,
+   "note": "THERE IS NO BRAD punch"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 80.28,
+   "gain": -12,
+   "note": "THERE IS NO BRAD punch"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 81.7,
+   "gain": -10,
+   "note": "blanket over head"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 82.2,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 82.56,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 82.92,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 83.28,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 83.64,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 84.0,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 84.36,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 84.72,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 85.08,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 85.44,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 85.8,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 86.16,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 86.52,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 86.88,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 87.24,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 87.6,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 87.96,
+   "gain": -13,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 88.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 88.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 89.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 89.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 90.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 90.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 91.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 91.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 92.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 92.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 93.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 93.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 94.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 94.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 95.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 95.82,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 96.32,
+   "gain": -18,
+   "note": "heartbeat through the blanket"
+  }
+ ]
+}

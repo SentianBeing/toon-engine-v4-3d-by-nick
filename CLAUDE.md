@@ -4,9 +4,18 @@ The person running this repo writes the **script** and does the **quality checks
 
 Setup is in `SETUP.md`. Every command runs from `engine/`.
 
+## Series continuations (Part 2 of an existing video)
+Before planning a continuation, read that series' bible and treat it as canon. Story, characters, running gags, open threads, cast code, sets, music and sound effects are all in it.
+- **"What If You Felt Everything Your Crush Felt?" (2 AM Hands):** `episodes/Felt Everything Your Crush Felt (Hands)/scripts & plans/HANDS_SERIES_BIBLE.md`.
+  - Cast: `addHands()` from `src/episodes/hands_cast.js`. Music: `assets/music/hands/`.
+  - Episode ids: `hands2_hook`, `hands2_p1`, …
+  - Copy set-up and staging from the matching Part 1 module, but follow today's rules (classic mode, lidded faces, quoted dialogue).
+- One script file can feed every part: `new_episode.py ... --section N --prefix H` takes the Nth `---` section of the script.
+- A NEW concept folder is git-ignored until you add a whitelist entry for it in `.gitignore`. Copy the Hands block there.
+
 ## Workflow (every episode part)
 1. **Plan**: copy the script into `episodes/<Concept>/scripts & plans/` and write `<ep>_PLAN.md`. It covers the cast (from `docs/CHARACTERS.md`), the sets, and a shot list per line: camera, faces and blocking. Get the plan approved before building.
-2. **Scaffold**: `python tools/new_episode.py "<Concept>" <ep> <script.md>`. Then edit `script.json`:
+2. **Scaffold**: `python tools/new_episode.py "<Concept>" <ep> <script.md> [--section N --prefix H]`. Then edit `script.json`:
    - One paragraph per spoken line, with ids like `H01`.
    - Dialogue in "quotes", narration without.
    - Optional delivery tags like `[panicking]` at the start of `say`.

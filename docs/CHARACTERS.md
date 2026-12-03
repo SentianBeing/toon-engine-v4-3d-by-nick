@@ -2,6 +2,8 @@
 
 Every episode reuses these characters. Add one with `studio.add('<factory>', { id, ...options })`. An unknown name throws an error that lists every valid name.
 
+**2 AM Hands series (Nick, Ava, Tyler, Chloe, Brad):** use `addHands(studio, key)` from `engine/src/episodes/hands_cast.js`. It holds the exact Part 1 looks; keys and personalities are in the series bible.
+
 ## Main cast (current look)
 | Role | Factory + options | Notes |
 |---|---|---|

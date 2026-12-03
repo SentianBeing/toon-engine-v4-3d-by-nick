@@ -1,0 +1,123 @@
+{
+ "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+ "voice_name": "Mark - Natural Conversations",
+ "model": "eleven_v4_turbo",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8
+ },
+ "context": true,
+ "lead": 0.4,
+ "tail": 1.0,
+ "title": "2 AM Hands - part 7",
+ "lines": [
+  {
+   "id": "V01",
+   "p": 1,
+   "say": "\"Okay, but who's at 2 AM?\" you asked. \"Is it Brad?\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V02",
+   "p": 2,
+   "say": "She blinked. \"Who the hell is Brad?\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V03",
+   "p": 3,
+   "say": "\"Gym guy. Has hands.\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V04",
+   "p": 4,
+   "say": "Ava stared at you for a full five seconds.",
+   "gap": 1.9
+  },
+  {
+   "id": "V05",
+   "p": 5,
+   "say": "Then she burst out laughing so hard she had to sit down on the steps.",
+   "gap": 0.4
+  },
+  {
+   "id": "V06",
+   "p": 6,
+   "say": "\"Nick. It's Chloe.\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V07",
+   "p": 7,
+   "say": "\"Your roommate?\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V08",
+   "p": 8,
+   "say": "\"She's in massage therapy school! She has her final practical next week. She practices on me every night because nobody else will let her.\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V09",
+   "p": 9,
+   "say": "\"At 2 AM?\"",
+   "gap": 0.3
+  },
+  {
+   "id": "V10",
+   "p": 10,
+   "say": "\"That's when she gets back from her shift! And I have a terrible back from carrying your GPA in lab for two years!\"",
+   "gap": 0.5
+  },
+  {
+   "id": "V11",
+   "p": 11,
+   "say": "So there was no boyfriend.",
+   "gap": 0.3
+  },
+  {
+   "id": "V12",
+   "p": 12,
+   "say": "There was no Brad.",
+   "gap": 0.4
+  },
+  {
+   "id": "V13",
+   "p": 13,
+   "say": "There was just Chloe, a bottle of lavender oil, and a very intense study schedule.",
+   "gap": 0.45
+  },
+  {
+   "id": "V14",
+   "p": 14,
+   "say": "You'd never been more relieved in your entire life.",
+   "gap": 0.6
+  },
+  {
+   "id": "V15",
+   "p": 15,
+   "say": "When you told Tyler, he went quiet for a long time.",
+   "gap": 1.3
+  },
+  {
+   "id": "V16",
+   "p": 16,
+   "say": "\"So Brad's... not real?\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V17",
+   "p": 17,
+   "say": "\"Brad's real. Brad's just not involved.\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V18",
+   "p": 18,
+   "say": "\"Bro, I can't believe I hated that man for nothing.\"",
+   "gap": 0.4
+  }
+ ]
+}

@@ -14,6 +14,7 @@ A browser-based 3D puppet engine for narrated "What if…" story videos. It uses
 | `engine/assets/` | Music, SFX (Mixkit sounds are downloaded on first use), baked set data |
 | `episodes/<Concept>/<ep>/` | Per-episode data: `script.json`, `timing.json`, `audio.json`, `audio/` |
 | `episodes/Stuck in an Elevator (s91)/` | Complete example: script, plan, voice, cast sheets, hook stills |
+| `episodes/Felt Everything Your Crush Felt (Hands)/` | **Part 2 workspace** for the 2 AM Hands series: series bible, Part 1 script, look book, Part 1 timing/cues. Cast in `engine/src/episodes/hands_cast.js`, themes in `engine/assets/music/hands/` |
 | `docs/` | Cast reference and the pipeline cheat sheet |
 
 ## The pipeline in one screen (run from `engine/`)

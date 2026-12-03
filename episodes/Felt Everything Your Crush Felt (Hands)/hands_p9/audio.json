@@ -1,0 +1,415 @@
+{
+ "tail": 3.6,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "music",
+   "file": "audio/music/X_march.wav",
+   "at": 0,
+   "until": 25.82,
+   "norm": -19,
+   "gain": -12,
+   "duck": 8,
+   "note": "war montage march",
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "mutes": [
+    [
+     12.3,
+     13.7
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Y_fanfare.wav",
+   "at": 4.08,
+   "until": 5.68,
+   "norm": -19,
+   "gain": -9,
+   "duck": 4,
+   "note": "mission card fanfare",
+   "fadeOut": 0.3
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Y_fanfare.wav",
+   "at": 15.11,
+   "until": 16.71,
+   "norm": -19,
+   "gain": -9,
+   "duck": 4,
+   "note": "mission card fanfare",
+   "fadeOut": 0.3
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Y_fanfare.wav",
+   "at": 25.82,
+   "until": 27.42,
+   "norm": -19,
+   "gain": -9,
+   "duck": 4,
+   "note": "mission card fanfare",
+   "fadeOut": 0.3
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 31.3,
+   "until": 36.8,
+   "norm": -19,
+   "gain": -11,
+   "duck": 8,
+   "note": "very, very slowly",
+   "fadeIn": 0.6,
+   "fadeOut": 0.05
+  },
+  {
+   "type": "music",
+   "file": "audio/music/W_stroll.wav",
+   "at": 39.3,
+   "until": 41.72,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "robot walk out",
+   "fadeIn": 0.05,
+   "fadeOut": 0.15
+  },
+  {
+   "file": "sfx/mixkit/566.wav",
+   "at": 0,
+   "gain": -18,
+   "note": "drum roll",
+   "until": 2.9,
+   "fadeOut": 0.2
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 2.85,
+   "gain": -14,
+   "note": "war paint swipe"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 4.08,
+   "gain": -16,
+   "note": "card slides in"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 4.43,
+   "gain": -12,
+   "note": "ENGAGED stamp"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 15.11,
+   "gain": -16,
+   "note": "card slides in"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 15.459999999999999,
+   "gain": -12,
+   "note": "ENGAGED stamp"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 25.82,
+   "gain": -16,
+   "note": "card slides in"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 26.17,
+   "gain": -12,
+   "note": "ENGAGED stamp"
+  },
+  {
+   "file": "synth:pop",
+   "at": 7.6,
+   "gain": -21,
+   "note": "ice drip"
+  },
+  {
+   "file": "synth:pop",
+   "at": 8.7,
+   "gain": -21,
+   "note": "ice drip"
+  },
+  {
+   "file": "synth:pop",
+   "at": 9.8,
+   "gain": -21,
+   "note": "ice drip"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 10.85,
+   "gain": -18,
+   "note": "the chill"
+  },
+  {
+   "file": "sfx/mixkit/759.wav",
+   "at": 12.75,
+   "gain": -10,
+   "note": "lamp crash"
+  },
+  {
+   "file": "sfx/shush.wav",
+   "at": 13.2,
+   "gain": -4,
+   "note": "SHHH!"
+  },
+  {
+   "file": "synth:tick",
+   "at": 15.6,
+   "gain": -16,
+   "note": "clicker"
+  },
+  {
+   "file": "synth:tick",
+   "at": 26.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 27.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 28.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 29.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 30.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 31.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 32.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 33.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 34.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 35.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:tick",
+   "at": 36.0,
+   "gain": -18,
+   "note": "lecture clock"
+  },
+  {
+   "file": "synth:crackle",
+   "at": 34.88,
+   "gain": -9,
+   "note": "pencil snap"
+  },
+  {
+   "file": "synth:pop",
+   "at": 36.85,
+   "gain": -12,
+   "note": "shoots up"
+  },
+  {
+   "file": "synth:tick",
+   "at": 39.5,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 39.82,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 40.14,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 40.46,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 40.78,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 41.1,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "synth:tick",
+   "at": 41.42,
+   "gain": -16,
+   "note": "stiff footsteps"
+  },
+  {
+   "file": "sfx/mixkit/199.wav",
+   "at": 41.25,
+   "gain": -14,
+   "note": "door",
+   "until": 41.72,
+   "fadeOut": 0.05
+  },
+  {
+   "file": "sfx/phone_buzz.wav",
+   "at": 42.12,
+   "gain": -8,
+   "note": "bzzt"
+  },
+  {
+   "file": "synth:pop",
+   "at": 44.6,
+   "gain": -14,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 49.0,
+   "gain": -14,
+   "note": "message"
+  },
+  {
+   "file": "synth:pop",
+   "at": 50.36,
+   "gain": -14,
+   "note": "message"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 52.12,
+   "gain": -10,
+   "note": "THERE IS NO BRAD sent"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 41.72,
+   "until": 59.61,
+   "gain": -30,
+   "loop": true,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3,
+   "note": "restroom room tone"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1325.wav",
+   "at": 41.72,
+   "until": 42.9,
+   "gain": -22,
+   "loop": true,
+   "fadeOut": 0.2,
+   "note": "tap running, splash"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/G_besties.wav",
+   "at": 42.9,
+   "until": 52.1,
+   "norm": -19,
+   "gain": -13,
+   "duck": 8,
+   "fadeIn": 0.3,
+   "fadeOut": 0.05,
+   "note": "texts"
+  },
+  {
+   "file": "sfx/mixkit/1325.wav",
+   "at": 54.51,
+   "gain": -20,
+   "until": 55.01,
+   "fadeOut": 0.15,
+   "note": "splash again"
+  },
+  {
+   "file": "sfx/mixkit/871.wav",
+   "at": 55.059999999999995,
+   "gain": -14,
+   "note": "Brad sparkle in the mirror"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Q_brad.wav",
+   "at": 55.01,
+   "until": 56.26,
+   "norm": -19,
+   "gain": -10,
+   "duck": 0,
+   "fadeOut": 0.02,
+   "note": "Brad theme in the mirror"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 56.23,
+   "gain": -8,
+   "note": "WHIP around"
+  },
+  {
+   "file": "sfx/mixkit/1927.wav",
+   "at": 56.71,
+   "gain": -12,
+   "note": "cricket: empty room"
+  },
+  {
+   "file": "synth:tick",
+   "at": 57.91,
+   "gain": -12,
+   "note": "slow turn back"
+  },
+  {
+   "file": "sfx/mixkit/1927.wav",
+   "at": 58.71,
+   "gain": -14,
+   "note": "cricket"
+  }
+ ]
+}

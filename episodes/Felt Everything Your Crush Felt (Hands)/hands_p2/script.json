@@ -1,0 +1,87 @@
+{
+ "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+ "voice_name": "Mark - Natural Conversations",
+ "model": "eleven_v4_turbo",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8
+ },
+ "context": true,
+ "lead": 0.4,
+ "tail": 1.0,
+ "title": "2 AM Hands - part 2",
+ "lines": [
+  {
+   "id": "N01",
+   "p": 1,
+   "say": "It started on her birthday.",
+   "gap": 0.5
+  },
+  {
+   "id": "N02",
+   "p": 2,
+   "say": "She blew out her candles, closed her eyes, and said, \"I wish someone knew exactly how I feel.\"",
+   "gap": 0.3
+  },
+  {
+   "id": "N03",
+   "p": 3,
+   "say": "Everyone laughed. You laughed. You ate three slices of cake.",
+   "gap": 0.6
+  },
+  {
+   "id": "N04",
+   "p": 4,
+   "say": "The next morning, you were brushing your teeth when a brain freeze hit you so hard you dropped your toothbrush.",
+   "gap": 0.3
+  },
+  {
+   "id": "N05",
+   "p": 5,
+   "say": "You weren't eating anything.",
+   "gap": 0.4
+  },
+  {
+   "id": "N06",
+   "p": 6,
+   "say": "Ten minutes later, Ava posted a story. \"First slushie of the day.\"",
+   "gap": 0.6
+  },
+  {
+   "id": "N07",
+   "p": 7,
+   "say": "At lunch, she stubbed her toe on a table leg. Across the cafeteria, you screamed and fell off your chair.",
+   "gap": 0.6
+  },
+  {
+   "id": "N08",
+   "p": 8,
+   "say": "In the afternoon, she got her eyebrows threaded. You were in the middle of a presentation. You yelled, \"OH MY GOD, MY FACE!\" in front of thirty people and a professor.",
+   "gap": 0.4
+  },
+  {
+   "id": "N09",
+   "p": 9,
+   "say": "You got a C.",
+   "gap": 0.7
+  },
+  {
+   "id": "N10",
+   "p": 10,
+   "say": "So that was the deal. Whatever Ava felt, you felt it too.",
+   "gap": 0.4
+  },
+  {
+   "id": "N11",
+   "p": 11,
+   "say": "But only one way. You could stab yourself with a fork and she'd feel nothing. You know, because you tried. Tyler watched.",
+   "gap": 0.4
+  },
+  {
+   "id": "N12",
+   "p": 12,
+   "say": "\"Bro,\" he said. \"This is the saddest superpower I've ever seen.\"",
+   "gap": 0.3
+  }
+ ]
+}

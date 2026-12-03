@@ -1,0 +1,157 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/2472.wav",
+   "at": 0,
+   "until": 64.77,
+   "gain": -27,
+   "fadeIn": 0.3,
+   "fadeOut": 0.5,
+   "loop": true,
+   "note": "morning birds"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/S_morning.wav",
+   "at": 0.1,
+   "until": 5.85,
+   "norm": -19,
+   "gain": -8,
+   "fadeIn": 0.1,
+   "fadeOut": 0.05,
+   "duck": 8,
+   "note": "morning, door swings open"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/I_tyler.wav",
+   "at": 7.55,
+   "until": 16.0,
+   "norm": -19,
+   "gain": -9,
+   "fadeIn": 0.0,
+   "fadeOut": 0.25,
+   "duck": 8,
+   "note": "he spills everything"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/T_villain.wav",
+   "at": 31.759999999999998,
+   "until": 61.2,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.0,
+   "fadeOut": 0.15,
+   "duck": 8,
+   "note": "the villain turn",
+   "mutes": [
+    [
+     40.3,
+     41.5
+    ],
+    [
+     45.0,
+     46.3
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/U_sting.wav",
+   "at": 61.3,
+   "until": 64.77,
+   "norm": -19,
+   "gain": -5,
+   "fadeIn": 0.0,
+   "fadeOut": 0.5,
+   "duck": 8,
+   "note": "not just her face"
+  },
+  {
+   "file": "sfx/mixkit/195.wav",
+   "at": 1.0,
+   "gain": -14,
+   "until": 2.4,
+   "fadeOut": 0.3,
+   "note": "door creaks open"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 10.08,
+   "gain": -17,
+   "note": "polaroid slap"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 11.24,
+   "gain": -17,
+   "note": "polaroid slap"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 12.28,
+   "gain": -17,
+   "note": "polaroid slap"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 13.24,
+   "gain": -17,
+   "note": "polaroid slap"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 14.84,
+   "gain": -17,
+   "note": "polaroid slap"
+  },
+  {
+   "file": "sfx/mixkit/1010.wav",
+   "at": 20.62,
+   "gain": -16,
+   "note": "pinch squeak"
+  },
+  {
+   "file": "sfx/mixkit/1010.wav",
+   "at": 23.78,
+   "gain": -9,
+   "note": "his yelp"
+  },
+  {
+   "file": "sfx/mixkit/870.wav",
+   "at": 27.47,
+   "gain": -17,
+   "note": "eyes go wide"
+  },
+  {
+   "file": "sfx/mixkit/316.wav",
+   "at": 32.56,
+   "gain": -10,
+   "note": "crows burst off the canopy"
+  },
+  {
+   "file": "sfx/mixkit/316.wav",
+   "at": 32.96,
+   "gain": -14,
+   "note": "crow 2"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 49.89,
+   "gain": -13,
+   "note": "back hits the door"
+  },
+  {
+   "file": "sfx/mixkit/2583.wav",
+   "at": 61.3,
+   "gain": -14,
+   "note": "flash"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 3.61,
+   "until": 40.23,
+   "gain": -30,
+   "fadeIn": 0.4,
+   "fadeOut": 0.1,
+   "loop": true,
+   "note": "night dorm room tone"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 42.48,
+   "until": 59.38,
+   "gain": -31,
+   "fadeIn": 0.1,
+   "fadeOut": 0.6,
+   "loop": true,
+   "note": "room tone back"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1070.wav",
+   "at": 5.69,
+   "until": 11.61,
+   "gain": -24,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6,
+   "loop": true,
+   "note": "clock ticking at 2 AM"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/A_2am_tiptoe.wav",
+   "at": 0.15,
+   "until": 23.44,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.4,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "mutes": [
+    [
+     9.91,
+     12.21
+    ]
+   ],
+   "note": "suspicious tiptoe; drops out on the eyes snapping open"
+  },
+  {
+   "file": "sfx/mixkit/966.wav",
+   "at": 9.94,
+   "gain": -12,
+   "note": "gasp - eyes snap open"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 9.84,
+   "gain": -20,
+   "note": "tiny whoosh on the snap zoom"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/B_heartrace.wav",
+   "at": 23.39,
+   "until": 28.63,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.15,
+   "fadeOut": 0.15,
+   "duck": 7,
+   "note": "heart racing"
+  },
+  {
+   "file": "sfx/mixkit/495.wav",
+   "at": 23.59,
+   "gain": -14,
+   "trim": [
+    0,
+    4.6
+   ],
+   "fadeOut": 0.5,
+   "note": "heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 27.12,
+   "gain": -10,
+   "note": "sheet yanked"
+  },
+  {
+   "file": "sfx/mixkit/2585.wav",
+   "at": 29.46,
+   "gain": -6,
+   "note": "lamp switch click"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 30.58,
+   "until": 40.23,
+   "norm": -21,
+   "gain": -7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.1,
+   "duck": 6,
+   "note": "hush - nobody's there"
+  },
+  {
+   "file": "sfx/mixkit/2842.wav",
+   "at": 32.09,
+   "gain": -12,
+   "trim": [
+    0,
+    1.4
+   ],
+   "fadeOut": 0.3,
+   "note": "deadbolt"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 40.23,
+   "until": 47.42,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.4,
+   "duck": 8,
+   "note": "cheeky-suspicious: it's happening to her"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/E_tyler.wav",
+   "at": 50.67,
+   "until": 59.38,
+   "norm": -20,
+   "gain": -8,
+   "fadeIn": 0.05,
+   "fadeOut": 0.6,
+   "duck": 7,
+   "note": "Tyler comedy button"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 54.98,
+   "gain": -12,
+   "note": "flops back, blanket over the nose"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 14.25,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 20.13,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 40.15,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 44.34,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 17.01,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 23.39,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 42.4,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 46.82,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 3.53,
+   "gain": -21,
+   "note": "whip"
+  }
+ ]
+}

@@ -41,6 +41,24 @@ engine/index.html.bak_subs
 /episodes/Stuck in an Elevator (s91)/stills/*
 !/episodes/Stuck in an Elevator (s91)/stills/S91_CAST_*.png
 !/episodes/Stuck in an Elevator (s91)/stills/S91_HOOK_stills_v3.png
+# ---- "2 AM Hands" series (Part 1 reference data + Part 2 work). Part 1 = text/timing only; Part 2 also keeps its voice cache
+!/episodes/Felt Everything Your Crush Felt (Hands)/
+/episodes/Felt Everything Your Crush Felt (Hands)/final/
+/episodes/Felt Everything Your Crush Felt (Hands)/reference/
+/episodes/Felt Everything Your Crush Felt (Hands)/scripts/
+/episodes/Felt Everything Your Crush Felt (Hands)/previews/
+/episodes/Felt Everything Your Crush Felt (Hands)/finals/
+/episodes/Felt Everything Your Crush Felt (Hands)/stills/*
+!/episodes/Felt Everything Your Crush Felt (Hands)/stills/HANDS_CAST_*.png
+/episodes/Felt Everything Your Crush Felt (Hands)/hands*/*
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands*/script.json
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands*/audio.json
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands*/timing.json
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands2*/audio/
+/episodes/Felt Everything Your Crush Felt (Hands)/hands2*/audio/*
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands2*/audio/narration.wav
+!/episodes/Felt Everything Your Crush Felt (Hands)/hands2*/audio/el/
+
 episodes/**/audio/mix.wav
 episodes/**/audio/*_stem.wav
 *.mp4

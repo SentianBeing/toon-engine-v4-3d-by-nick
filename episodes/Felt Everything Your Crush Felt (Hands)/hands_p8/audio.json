@@ -1,0 +1,241 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/2472.wav",
+   "at": 0,
+   "until": 19.06,
+   "gain": -31,
+   "fadeIn": 0.2,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "sunset birds"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 19.06,
+   "until": 21.25,
+   "gain": -32,
+   "fadeIn": 0.2,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "dorm night"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/2472.wav",
+   "at": 21.25,
+   "until": 41.29,
+   "gain": -31,
+   "fadeIn": 0.2,
+   "fadeOut": 0.15,
+   "loop": true,
+   "note": "sunset birds"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/K_wish.wav",
+   "at": 0,
+   "until": 2.1,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "relief carries over... and stops dead on \"done\"",
+   "fadeIn": 0.1,
+   "fadeOut": 0.05
+  },
+  {
+   "type": "music",
+   "file": "audio/music/T_villain.wav",
+   "at": 4.85,
+   "until": 19.06,
+   "norm": -19,
+   "gain": -11,
+   "duck": 8,
+   "note": "the evil grin is back (part 6 villain theme)",
+   "fadeIn": 0.6,
+   "fadeOut": 0.12
+  },
+  {
+   "type": "music",
+   "file": "audio/music/V_tease.wav",
+   "at": 21.25,
+   "until": 30.6,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "cat and mouse",
+   "fadeIn": 0.05,
+   "fadeOut": 0.2,
+   "mutes": [
+    [
+     23.31,
+     24.95
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 30.6,
+   "until": 34.55,
+   "norm": -19,
+   "gain": -10,
+   "duck": 8,
+   "note": "the lean-in",
+   "fadeIn": 0.5,
+   "fadeOut": 0.05
+  },
+  {
+   "type": "music",
+   "file": "audio/music/W_stroll.wav",
+   "at": 36.4,
+   "until": 41.29,
+   "norm": -19,
+   "gain": -9,
+   "duck": 8,
+   "note": "she strolls off",
+   "fadeIn": 0.05,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "sfx/mixkit/871.wav",
+   "at": 5.0,
+   "gain": -16,
+   "note": "evil glint"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 5.4,
+   "gain": -20,
+   "note": "a chill down his back"
+  },
+  {
+   "file": "synth:pop",
+   "at": 7.0,
+   "gain": -14,
+   "note": "Wait. (point)"
+  },
+  {
+   "file": "synth:pop",
+   "at": 12.0,
+   "gain": -16,
+   "note": "hop"
+  },
+  {
+   "file": "synth:pop",
+   "at": 12.88,
+   "gain": -16,
+   "note": "hop"
+  },
+  {
+   "file": "synth:pop",
+   "at": 13.95,
+   "gain": -16,
+   "note": "hop"
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 19.04,
+   "gain": -14,
+   "note": "whip to the dorm"
+  },
+  {
+   "file": "synth:tick",
+   "at": 19.51,
+   "gain": -14,
+   "note": "clock flip"
+  },
+  {
+   "file": "synth:tick",
+   "at": 19.91,
+   "gain": -14,
+   "note": "clock flip"
+  },
+  {
+   "file": "sfx/mixkit/989.wav",
+   "at": 20.77,
+   "gain": -12,
+   "note": "7:00 ALARM",
+   "until": 21.25,
+   "fadeOut": 0.05
+  },
+  {
+   "file": "synth:whoosh",
+   "at": 21.23,
+   "gain": -14,
+   "note": "whip back"
+  },
+  {
+   "file": "sfx/mixkit/1927.wav",
+   "at": 24.5,
+   "gain": -14,
+   "note": "one cricket after \"No.\""
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 25.85,
+   "gain": -16,
+   "note": "ear !"
+  },
+  {
+   "file": "synth:pop",
+   "at": 29.02,
+   "gain": -13,
+   "note": "TEMP 80F"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 33.65,
+   "gain": -16,
+   "note": "heartbeat"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 34.83,
+   "gain": -11,
+   "note": "heartbeat (camera pulse)"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 35.24,
+   "gain": -11,
+   "note": "heartbeat (camera pulse)"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 35.66,
+   "gain": -11,
+   "note": "heartbeat (camera pulse)"
+  },
+  {
+   "file": "sfx/mixkit/490.wav",
+   "at": 36.08,
+   "gain": -11,
+   "note": "heartbeat (camera pulse)"
+  },
+  {
+   "file": "sfx/mixkit/1458.wav",
+   "at": 34.9,
+   "gain": -15,
+   "note": "steam"
+  },
+  {
+   "file": "sfx/mixkit/1458.wav",
+   "at": 36.3,
+   "gain": -18,
+   "note": "steam"
+  },
+  {
+   "file": "sfx/mixkit/871.wav",
+   "at": 37.95,
+   "gain": -18,
+   "note": "the wink back"
+  }
+ ]
+}

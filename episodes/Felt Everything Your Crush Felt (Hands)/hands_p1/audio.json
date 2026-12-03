@@ -1,0 +1,344 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 0,
+   "until": 2.3,
+   "gain": -30,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "night room tone (rewind)"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 4.7,
+   "until": 6.9,
+   "gain": -31,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "night room tone"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 13.0,
+   "until": 14.67,
+   "gain": -31,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "night"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 16.62,
+   "until": 23.16,
+   "gain": -31,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "night"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 36.9,
+   "until": 47.96,
+   "gain": -32,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "evening dorm"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/1070.wav",
+   "at": 4.7,
+   "until": 5.62,
+   "gain": -21,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "clock tick 3 AM"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/364.wav",
+   "at": 26.21,
+   "until": 31.76,
+   "gain": -27,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "campus crowd"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/444.wav",
+   "at": 31.76,
+   "until": 36.9,
+   "gain": -27,
+   "fadeIn": 0.15,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "cafeteria chatter"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/G_besties.wav",
+   "at": 2.3,
+   "until": 36.9,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.25,
+   "duck": 8,
+   "mutes": [
+    [
+     29.3,
+     30.35
+    ]
+   ],
+   "note": "besties montage; drops out for his deadpan \"we're not\""
+  },
+  {
+   "type": "music",
+   "file": "audio/music/I_tyler.wav",
+   "at": 36.9,
+   "until": 46.55,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.05,
+   "fadeOut": 0.15,
+   "duck": 8,
+   "note": "Tyler interrogation"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/J_button.wav",
+   "at": 46.66,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.0,
+   "fadeOut": 0.4,
+   "duck": 6,
+   "note": "notification button"
+  },
+  {
+   "file": "sfx/mixkit/1092.wav",
+   "at": 1.1,
+   "gain": -9,
+   "note": "tape rewind",
+   "until": 2.3,
+   "fadeOut": 0.15
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 2.12,
+   "gain": -16,
+   "note": "flash into the lab"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 4.2,
+   "gain": -15,
+   "note": "shoulder bump"
+  },
+  {
+   "file": "sfx/mixkit/2573.wav",
+   "at": 7.5,
+   "gain": -21,
+   "note": "tv cursor"
+  },
+  {
+   "file": "sfx/mixkit/2573.wav",
+   "at": 7.9,
+   "gain": -21,
+   "note": "tv cursor"
+  },
+  {
+   "file": "sfx/mixkit/2573.wav",
+   "at": 8.3,
+   "gain": -21,
+   "note": "tv cursor"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 10.16,
+   "gain": -17,
+   "note": "mom texts"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 10.96,
+   "gain": -17,
+   "note": "mom texts"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 11.46,
+   "gain": -17,
+   "note": "mom texts"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 13.2,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 13.62,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 14.05,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 14.45,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 14.9,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 15.3,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 15.72,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 16.12,
+   "gain": -21,
+   "note": "reel pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 16.72,
+   "gain": -17,
+   "note": "meme pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 18.22,
+   "gain": -17,
+   "note": "meme pops"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 22.8,
+   "gain": -18,
+   "note": "literally us bubble"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 22.11,
+   "gain": -11,
+   "note": "cat slap"
+  },
+  {
+   "file": "sfx/mixkit/2244.wav",
+   "at": 35.3,
+   "gain": -15,
+   "note": "fries crunch"
+  },
+  {
+   "file": "sfx/mixkit/2244.wav",
+   "at": 36.65,
+   "gain": -17,
+   "note": "fries crunch 2"
+  },
+  {
+   "file": "sfx/mixkit/2966.wav",
+   "at": 46.62,
+   "gain": -9,
+   "lowpass": 420,
+   "note": "phone buzz on the bed"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 46.7,
+   "gain": -14,
+   "note": "notification"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 4.640000000000001,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 9.0,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 12.95,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 14.61,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 16.560000000000002,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 23.1,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 26.150000000000002,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 31.700000000000003,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 36.839999999999996,
+   "gain": -21,
+   "note": "whip"
+  }
+ ]
+}

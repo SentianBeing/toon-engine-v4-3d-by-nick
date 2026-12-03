@@ -1,0 +1,144 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/444.wav",
+   "at": 0,
+   "until": 37.2,
+   "gain": -33,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3,
+   "loop": true,
+   "note": "lab murmur"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 37.2,
+   "until": 43.98,
+   "gain": -30,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3,
+   "loop": true,
+   "note": "night room tone"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/G_besties.wav",
+   "at": 0.1,
+   "until": 36.4,
+   "norm": -19,
+   "gain": -9,
+   "fadeIn": 0.3,
+   "fadeOut": 0.15,
+   "duck": 9,
+   "mutes": [
+    [
+     17.85,
+     18.95
+    ],
+    [
+     35.9,
+     36.4
+    ]
+   ],
+   "note": "playful lab flirt; drops for \"No.\" and the button"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 37.2,
+   "until": 41.3,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.1,
+   "duck": 8,
+   "note": "awake at night"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Q_brad.wav",
+   "at": 41.3,
+   "until": 42.6,
+   "norm": -19,
+   "gain": -5,
+   "fadeOut": 0.05,
+   "duck": 4,
+   "note": "Brad sting"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 42.6,
+   "until": 43.98,
+   "norm": -19,
+   "gain": -7,
+   "trim": [
+    4.0,
+    6.0
+   ],
+   "fadeOut": 0.4,
+   "duck": 8,
+   "note": "horror hush"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 3.1,
+   "gain": -11,
+   "note": "elbow slips off the bench"
+  },
+  {
+   "file": "sfx/mixkit/2380.wav",
+   "at": 18.8,
+   "gain": -12,
+   "note": "notebook snatched up"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 31.38,
+   "gain": -8,
+   "note": "notebook slapped down"
+  },
+  {
+   "file": "sfx/mixkit/870.wav",
+   "at": 35.5,
+   "gain": -18,
+   "note": "wink sparkle"
+  },
+  {
+   "file": "sfx/mixkit/2583.wav",
+   "at": 41.2,
+   "gain": -13,
+   "note": "smash into Brad"
+  },
+  {
+   "file": "sfx/mixkit/966.wav",
+   "at": 42.65,
+   "gain": -12,
+   "note": "horror gasp"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 37.16,
+   "gain": -20,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 41.24,
+   "gain": -20,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 42.54,
+   "gain": -20,
+   "note": "whip"
+  }
+ ]
+}

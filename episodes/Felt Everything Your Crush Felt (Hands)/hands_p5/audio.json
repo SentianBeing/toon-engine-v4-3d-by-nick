@@ -1,0 +1,285 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 0,
+   "until": 40.68,
+   "gain": -30,
+   "fadeIn": 0.2,
+   "fadeOut": 0.3,
+   "loop": true,
+   "note": "2 AM room tone"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 0.2,
+   "until": 17.05,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.1,
+   "fadeOut": 0.25,
+   "duck": 8,
+   "note": "the presses / the melt"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/B_heartrace.wav",
+   "at": 17.05,
+   "until": 28.45,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.1,
+   "fadeOut": 0.05,
+   "duck": 8,
+   "note": "he snaps, types, sends"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/E_tyler.wav",
+   "at": 35.9,
+   "until": 40.68,
+   "norm": -19,
+   "gain": -8,
+   "fadeIn": 0.0,
+   "fadeOut": 0.25,
+   "duck": 8,
+   "note": "Tyler button"
+  },
+  {
+   "file": "synth:tick",
+   "at": 1.5,
+   "gain": -14,
+   "note": "clock"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 17.3,
+   "gain": -13,
+   "note": "bolts upright, duvet"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.13,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.22,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.3,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.39,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.48,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.57,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.65,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.74,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.83,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 21.91,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.0,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.09,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.18,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.26,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.35,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.44,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.52,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.61,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.7,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.78,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.87,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 22.96,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 23.05,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "synth:tick",
+   "at": 23.13,
+   "gain": -24,
+   "note": "key click"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 24.25,
+   "gain": -14,
+   "note": "sent"
+  },
+  {
+   "file": "sfx/mixkit/495.wav",
+   "at": 28.45,
+   "gain": -12,
+   "until": 31.0,
+   "fadeOut": 0.2,
+   "note": "heartbeat under the dots"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 31.0,
+   "gain": -12,
+   "note": "her reply"
+  },
+  {
+   "file": "sfx/mixkit/966.wav",
+   "at": 31.4,
+   "gain": -16,
+   "note": "his gasp"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 33.82,
+   "gain": -11,
+   "note": "throw whoosh"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 34.57,
+   "gain": -14,
+   "note": "lands on Tyler"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 39.6,
+   "gain": -14,
+   "note": "duvet over his head"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 3.66,
+   "gain": -22,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 11.2,
+   "gain": -22,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 13.1,
+   "gain": -22,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 32.36,
+   "gain": -22,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 33.22,
+   "gain": -22,
+   "note": "whip"
+  }
+ ]
+}

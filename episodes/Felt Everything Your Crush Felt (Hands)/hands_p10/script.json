@@ -1,0 +1,200 @@
+{
+ "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+ "voice_name": "Mark - Natural Conversations",
+ "model": "eleven_v4_turbo",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8
+ },
+ "context": true,
+ "lead": 0.4,
+ "tail": 1.0,
+ "title": "2 AM Hands - part 10",
+ "lines": [
+  {
+   "id": "V01",
+   "p": 1,
+   "say": "That night, your phone buzzed. It was Ava.",
+   "gap": 0.4
+  },
+  {
+   "id": "V02",
+   "p": 2,
+   "say": "\"Chloe's out tonight, by the way.\"",
+   "gap": 0.35,
+   "sub": "\"chloe's out tonight btw\""
+  },
+  {
+   "id": "V03",
+   "p": 3,
+   "say": "\"so no massage?\"",
+   "gap": 0.35
+  },
+  {
+   "id": "V04",
+   "p": 4,
+   "say": "\"nope.\"",
+   "gap": 0.4,
+   "sub": "\"nope 😇\""
+  },
+  {
+   "id": "V05",
+   "p": 5,
+   "say": "\"then why are you texting me at 1 AM?\"",
+   "gap": 0.35,
+   "sub": "\"then why are you texting me at 1 am\""
+  },
+  {
+   "id": "V06",
+   "p": 6,
+   "say": "\"because I'm about to take a bath.\"",
+   "gap": 0.3,
+   "sub": "\"because i'm about to take a bath.\""
+  },
+  {
+   "id": "V07",
+   "p": 7,
+   "say": "\"a long one.\"",
+   "gap": 0.45
+  },
+  {
+   "id": "V08",
+   "p": 8,
+   "say": "\"Ava.\"",
+   "gap": 0.35,
+   "sub": "\"ava.\""
+  },
+  {
+   "id": "V09",
+   "p": 9,
+   "say": "\"with that lavender oil you like so much.\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V10",
+   "p": 10,
+   "say": "[shouting] \"AVA!\"",
+   "gap": 0.4,
+   "sub": "\"AVA.\""
+  },
+  {
+   "id": "V11",
+   "p": 11,
+   "say": "\"goodnight, Nick.\"",
+   "gap": 0.8,
+   "sub": "\"goodnight nick 😘\""
+  },
+  {
+   "id": "V12",
+   "p": 12,
+   "say": "You put the phone down. You close your eyes. And you pray.",
+   "gap": 0.6
+  },
+  {
+   "id": "V13",
+   "p": 13,
+   "say": "Then you feel it.",
+   "gap": 0.5
+  },
+  {
+   "id": "V14",
+   "p": 14,
+   "say": "Warm water. Slowly rising. Your whole body relaxing, inch by inch.",
+   "gap": 0.6
+  },
+  {
+   "id": "V15",
+   "p": 15,
+   "say": "Then something else.",
+   "gap": 0.4
+  },
+  {
+   "id": "V16",
+   "p": 16,
+   "say": "Her heart. It's racing. Pounding. Way faster than any bath should make it.",
+   "gap": 0.5
+  },
+  {
+   "id": "V17",
+   "p": 17,
+   "say": "You sit up.",
+   "gap": 0.35
+  },
+  {
+   "id": "V18",
+   "p": 18,
+   "say": "Because she's not doing anything. She's just lying there.",
+   "gap": 0.4
+  },
+  {
+   "id": "V19",
+   "p": 19,
+   "say": "Thinking.",
+   "gap": 0.8
+  },
+  {
+   "id": "V20",
+   "p": 20,
+   "say": "Your phone buzzes one last time.",
+   "gap": 0.4
+  },
+  {
+   "id": "V21",
+   "p": 21,
+   "say": "\"can you feel that?\"",
+   "gap": 0.6,
+   "sub": "\"can u feel that?\""
+  },
+  {
+   "id": "V22",
+   "p": 22,
+   "say": "You stare at the screen. Your face is burning.",
+   "gap": 0.4
+  },
+  {
+   "id": "V23",
+   "p": 23,
+   "say": "\"...what are you thinking about?\"",
+   "gap": 0.4,
+   "sub": "\"…what are you thinking about?\""
+  },
+  {
+   "id": "V24",
+   "p": 24,
+   "say": "Three dots appear. They disappear. Then they come back.",
+   "gap": 0.5
+  },
+  {
+   "id": "V25",
+   "p": 25,
+   "say": "\"wouldn't you like to know.\"",
+   "gap": 0.6,
+   "sub": "\"wouldn't you like to know 😏\""
+  },
+  {
+   "id": "V26",
+   "p": 26,
+   "say": "From the other bed, Tyler groans. \"Bro. Is it Brad?\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V27",
+   "p": 27,
+   "say": "[shouting] \"THERE. IS. NO. BRAD.\"",
+   "gap": 0.6,
+   "sub": "\"THERE. IS. NO. BRAD.\""
+  },
+  {
+   "id": "V28",
+   "p": 28,
+   "say": "You pull the blanket over your head, your heart racing just as fast as hers.",
+   "gap": 1.0
+  },
+  {
+   "id": "V29",
+   "p": 29,
+   "say": "So, if you could feel everything your crush felt, what's the first thing you'd want to find out? Comment down below, and let us know if you want part two.",
+   "gap": 1.0
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 0,
+   "until": 46.46,
+   "gain": -30,
+   "fadeIn": 0.1,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "night room tone"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 51.74,
+   "until": 52.41,
+   "gain": -30,
+   "fadeIn": 0.1,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "room"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 54.6,
+   "until": 60.66,
+   "gain": -30,
+   "fadeIn": 0.1,
+   "fadeOut": 0.2,
+   "loop": true,
+   "note": "room"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/A_2am_tiptoe.wav",
+   "at": 0.1,
+   "until": 2.85,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "2 AM tiptoe"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/D_sultry.wav",
+   "at": 2.85,
+   "until": 18.35,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "the hands (same theme as the hook)"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/I_tyler.wav",
+   "at": 18.35,
+   "until": 46.4,
+   "norm": -19,
+   "gain": -8,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "Tyler's theory",
+   "mutes": [
+    [
+     38.95,
+     41.2
+    ]
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Q_brad.wav",
+   "at": 46.46,
+   "until": 51.74,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.04,
+   "duck": 8,
+   "note": "Brad hero workout"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/Q_brad.wav",
+   "at": 52.41,
+   "until": 54.6,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.2,
+   "duck": 8,
+   "note": "Brad has hands",
+   "trim": [
+    5.2,
+    8.0
+   ]
+  },
+  {
+   "type": "music",
+   "file": "audio/music/C_hush.wav",
+   "at": 54.6,
+   "until": 60.66,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.4,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "cannot stop thinking"
+  },
+  {
+   "file": "synth:tick",
+   "at": 1.76,
+   "gain": -12,
+   "note": "clock flips to 2:00"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 3.0,
+   "gain": -17,
+   "note": "duvet rustle"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 15.9,
+   "gain": -17,
+   "note": "duvet rustle"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 18.6,
+   "gain": -17,
+   "note": "duvet rustle"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 19.0,
+   "gain": -17,
+   "note": "duvet rustle"
+  },
+  {
+   "file": "sfx/mixkit/1898.wav",
+   "at": 54.7,
+   "gain": -17,
+   "note": "duvet rustle"
+  },
+  {
+   "file": "sfx/mixkit/2167.wav",
+   "at": 42.01,
+   "gain": -9,
+   "note": "finger snap"
+  },
+  {
+   "file": "sfx/mixkit/870.wav",
+   "at": 42.05,
+   "gain": -17,
+   "note": "idea sparkle"
+  },
+  {
+   "file": "sfx/mixkit/2583.wav",
+   "at": 46.3,
+   "gain": -14,
+   "note": "into the imagination"
+  },
+  {
+   "file": "sfx/mixkit/2102.wav",
+   "at": 46.8,
+   "gain": -17,
+   "note": "dumbbell"
+  },
+  {
+   "file": "sfx/mixkit/2102.wav",
+   "at": 47.4,
+   "gain": -17,
+   "note": "dumbbell"
+  },
+  {
+   "file": "synth:crackle",
+   "at": 52.95,
+   "gain": -9,
+   "note": "knuckle crack"
+  },
+  {
+   "file": "sfx/mixkit/870.wav",
+   "at": 53.3,
+   "gain": -18,
+   "note": "glint"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 51.68,
+   "gain": -18,
+   "note": "snap back to the room"
+  },
+  {
+   "file": "sfx/mixkit/2583.wav",
+   "at": 52.35,
+   "gain": -18,
+   "note": "back into the imagination"
+  }
+ ]
+}

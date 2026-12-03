@@ -1,0 +1,84 @@
+{
+ "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+ "voice_name": "Mark - Natural Conversations",
+ "model": "eleven_v4_turbo",
+ "settings": {
+  "stability": 0.45,
+  "similarity_boost": 0.8
+ },
+ "context": true,
+ "lead": 0.4,
+ "tail": 1.0,
+ "title": "2 AM Hands - part 9",
+ "lines": [
+  {
+   "id": "V01",
+   "p": 1,
+   "say": "Over the next few days, Ava went to war.",
+   "gap": 0.5
+  },
+  {
+   "id": "V02",
+   "p": 2,
+   "say": "In the library, she held an ice cube against the back of her neck while staring at you from across the room.",
+   "gap": 0.35
+  },
+  {
+   "id": "V03",
+   "p": 3,
+   "say": "You shivered so hard you knocked over a study lamp.",
+   "gap": 0.6
+  },
+  {
+   "id": "V04",
+   "p": 4,
+   "say": "During your big presentation, she sat in the front row and slowly tickled the bottom of her own foot.",
+   "gap": 0.35
+  },
+  {
+   "id": "V05",
+   "p": 5,
+   "say": "You started wheezing in the middle of your conclusion.",
+   "gap": 0.6
+  },
+  {
+   "id": "V06",
+   "p": 6,
+   "say": "And one afternoon, during the quietest lecture of the semester, she looked right at you, and very, very slowly ran one finger across her collarbone.",
+   "gap": 0.5
+  },
+  {
+   "id": "V07",
+   "p": 7,
+   "say": "You stood up, said \"I need water,\" and walked straight out.",
+   "gap": 0.6
+  },
+  {
+   "id": "V08",
+   "p": 8,
+   "say": "Tyler texted you thirty seconds later. \"bro why did you just speedwalk out of class like you saw a ghost\"",
+   "gap": 0.35,
+   "sub": "Tyler texted you thirty seconds later. \"bro why did u just speedwalk out of class like you saw a ghost\""
+  },
+  {
+   "id": "V09",
+   "p": 9,
+   "say": "\"don't ask.\"",
+   "gap": 0.4
+  },
+  {
+   "id": "V10",
+   "p": 10,
+   "say": "\"is it Brad?\"",
+   "gap": 0.4,
+   "sub": "\"is it brad\""
+  },
+  {
+   "id": "V11",
+   "p": 11,
+   "say": "[shouting] \"THERE IS NO BRAD!\"",
+   "gap": 1.0,
+   "sub": "\"THERE IS NO BRAD\""
+  }
+ ]
+}

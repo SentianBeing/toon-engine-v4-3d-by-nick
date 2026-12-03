@@ -1,0 +1,360 @@
+{
+ "tail": 0,
+ "voiceGain": 0,
+ "musicGain": -2,
+ "sfxGain": 0,
+ "cues": [
+  {
+   "type": "music",
+   "file": "audio/music/K_wish.wav",
+   "at": 0.1,
+   "until": 15.38,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "music-box waltz: birthday + wish"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/L_mishaps.wav",
+   "at": 15.38,
+   "until": 49.5,
+   "norm": -19,
+   "gain": -6,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "mutes": [
+    [
+     18.2,
+     19.95
+    ],
+    [
+     31.85,
+     33.6
+    ],
+    [
+     35.4,
+     38.2
+    ],
+    [
+     44.5,
+     46.65
+    ]
+   ],
+   "note": "comic mishaps march; drops out on every pain hit"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/M_deal.wav",
+   "at": 51.8,
+   "until": 70.0,
+   "norm": -19,
+   "gain": -7,
+   "fadeIn": 0.05,
+   "fadeOut": 0.3,
+   "duck": 8,
+   "note": "the one-way deal"
+  },
+  {
+   "type": "music",
+   "file": "audio/music/N_sad.wav",
+   "at": 70.38,
+   "norm": -19,
+   "gain": -5,
+   "fadeOut": 0.3,
+   "duck": 4,
+   "note": "sad bassoon button"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/444.wav",
+   "at": 0,
+   "until": 15.38,
+   "gain": -30,
+   "fadeIn": 0.15,
+   "fadeOut": 0.25,
+   "loop": true,
+   "note": "party chatter"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/444.wav",
+   "at": 30.12,
+   "until": 38.24,
+   "gain": -26,
+   "fadeIn": 0.15,
+   "fadeOut": 0.25,
+   "loop": true,
+   "note": "cafeteria chatter"
+  },
+  {
+   "type": "amb",
+   "file": "sfx/mixkit/3081.wav",
+   "at": 51.8,
+   "until": 71.54,
+   "gain": -32,
+   "fadeIn": 0.15,
+   "fadeOut": 0.25,
+   "loop": true,
+   "note": "dorm evening"
+  },
+  {
+   "file": "sfx/mixkit/974.wav",
+   "at": 0.15,
+   "gain": -24,
+   "until": 2.4,
+   "fadeOut": 0.3,
+   "note": "party cheer"
+  },
+  {
+   "file": "sfx/mixkit/2661.wav",
+   "at": 3.18,
+   "gain": -9,
+   "note": "candle blow"
+  },
+  {
+   "file": "sfx/mixkit/870.wav",
+   "at": 8.3,
+   "gain": -12,
+   "note": "the wish sparkles"
+  },
+  {
+   "file": "sfx/mixkit/2583.wav",
+   "at": 8.4,
+   "gain": -17,
+   "note": "magic light"
+  },
+  {
+   "file": "sfx/mixkit/429.wav",
+   "at": 9.55,
+   "gain": -17,
+   "until": 12.3,
+   "fadeOut": 0.4,
+   "note": "everyone laughed"
+  },
+  {
+   "file": "sfx/mixkit/966.wav",
+   "at": 18.3,
+   "gain": -11,
+   "note": "brain freeze gasp"
+  },
+  {
+   "file": "sfx/mixkit/1172.wav",
+   "at": 18.25,
+   "gain": -13,
+   "until": 21.8,
+   "fadeOut": 0.8,
+   "note": "icy wind"
+  },
+  {
+   "file": "sfx/mixkit/3088.wav",
+   "at": 20.7,
+   "gain": -9,
+   "note": "toothbrush clatters in the sink"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 24.7,
+   "gain": -16,
+   "note": "story opens"
+  },
+  {
+   "file": "sfx/mixkit/2356.wav",
+   "at": 27.75,
+   "gain": -17,
+   "note": "story caption"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 31.88,
+   "gain": -7,
+   "note": "toe meets table leg"
+  },
+  {
+   "file": "sfx/mixkit/967.wav",
+   "at": 31.95,
+   "gain": -10,
+   "note": "her gasp"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 34.05,
+   "gain": -13,
+   "note": "whip pan across the cafeteria"
+  },
+  {
+   "file": "sfx/mixkit/391.wav",
+   "at": 35.45,
+   "gain": -6,
+   "until": 37.2,
+   "fadeOut": 0.3,
+   "note": "his scream"
+  },
+  {
+   "file": "sfx/mixkit/753.wav",
+   "at": 36.55,
+   "gain": -9,
+   "note": "falls off the bench"
+  },
+  {
+   "file": "sfx/mixkit/429.wav",
+   "at": 37.1,
+   "gain": -21,
+   "until": 38.24,
+   "fadeOut": 0.3,
+   "note": "cafeteria laughs"
+  },
+  {
+   "file": "synth:tick",
+   "at": 38.4,
+   "gain": -22,
+   "note": "thread yank"
+  },
+  {
+   "file": "synth:tick",
+   "at": 39.1,
+   "gain": -22,
+   "note": "thread yank"
+  },
+  {
+   "file": "synth:tick",
+   "at": 39.8,
+   "gain": -22,
+   "note": "thread yank"
+  },
+  {
+   "file": "synth:tick",
+   "at": 40.49,
+   "gain": -22,
+   "note": "thread yank"
+  },
+  {
+   "file": "synth:tick",
+   "at": 41.19,
+   "gain": -22,
+   "note": "thread yank"
+  },
+  {
+   "file": "sfx/mixkit/967.wav",
+   "at": 46.6,
+   "gain": -15,
+   "note": "class gasps"
+  },
+  {
+   "file": "sfx/mixkit/429.wav",
+   "at": 47.3,
+   "gain": -21,
+   "until": 49.5,
+   "fadeOut": 0.4,
+   "note": "class snickers"
+  },
+  {
+   "file": "sfx/mixkit/2150.wav",
+   "at": 50.38,
+   "gain": -9,
+   "note": "C stamp"
+  },
+  {
+   "file": "sfx/mixkit/1923.wav",
+   "at": 59.81,
+   "gain": -15,
+   "lowpass": 2500,
+   "note": "fork stab"
+  },
+  {
+   "file": "sfx/mixkit/1923.wav",
+   "at": 62.59,
+   "gain": -15,
+   "lowpass": 2500,
+   "note": "fork stab"
+  },
+  {
+   "file": "sfx/mixkit/1923.wav",
+   "at": 63.04,
+   "gain": -15,
+   "lowpass": 2500,
+   "note": "fork stab"
+  },
+  {
+   "file": "sfx/mixkit/2244.wav",
+   "at": 64.2,
+   "gain": -21,
+   "note": "Tyler's chips"
+  },
+  {
+   "file": "sfx/mixkit/2244.wav",
+   "at": 65.0,
+   "gain": -21,
+   "note": "Tyler's chips"
+  },
+  {
+   "file": "sfx/mixkit/2244.wav",
+   "at": 66.6,
+   "gain": -21,
+   "note": "Tyler's chips"
+  },
+  {
+   "file": "sfx/mixkit/2357.wav",
+   "at": 60.3,
+   "gain": -24,
+   "note": "Ava scrolling"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 15.32,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 30.06,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 38.18,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 41.64,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 51.74,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 53.46,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 55.0,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 59.96,
+   "gain": -21,
+   "note": "whip"
+  },
+  {
+   "file": "sfx/mixkit/1490.wav",
+   "at": 61.54,
+   "gain": -21,
+   "note": "whip"
+  }
+ ]
+}
